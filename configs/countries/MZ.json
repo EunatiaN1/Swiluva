@@ -1,0 +1,37 @@
+{
+  "iso_code": "MZ",
+  "name": "Mozambique",
+  "phone_prefix": "+258",
+  "phone_regex": "^\\+258[0-9]{9}$",
+  "currency": "MZN",
+  "currency_symbol": "MT",
+  "met_authority": "Instituto Nacional de Meteorologia (INAM)",
+  "weather_source_priorities": [
+    "INAM",
+    "CHIRPS",
+    "Sentinel-1",
+    "Sentinel-2",
+    "SMAP"
+  ],
+  "ussd_gateway": {
+    "provider": "africas_talking",
+    "short_code": "*888*7945#",
+    "country_code": "MZ"
+  },
+  "hazard_thresholds": {
+    "flood_rain_24h_mm": 60.0,
+    "flood_rain_72h_mm": 115.0,
+    "flood_surface_water_change_pct": 15.0,
+    "drought_spi_threshold": -1.5,
+    "drought_soil_moisture_pct": 20.0,
+    "drought_ndvi_anomaly": -0.18,
+    "rainfall_regime": "tropical_cyclone_summer"
+  },
+  "primary_crops": [
+    "cassava",
+    "maize",
+    "rice",
+    "cashew"
+  ],
+  "regions": {}
+}

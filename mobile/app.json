@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Swiluva",
+    "slug": "swiluva",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "org.swiluva.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#1B5E20"
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "RECORD_AUDIO"
+      ]
+    },
+    "extra": {
+      "apiBaseUrl": "https://api.swiluva.org"
+    }
+  }
+}

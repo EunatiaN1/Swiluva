@@ -1,0 +1,255 @@
+{
+  "pilot_farms": [
+    {
+      "slug": "za-limpopo-smallholder",
+      "country_iso": "ZA",
+      "region_code": null,
+      "name": "Tzaneen Valley Smallholder",
+      "farm_type": "smallholder",
+      "centroid_lat": -23.8332,
+      "centroid_lon": 30.1635,
+      "total_area_ha": 3.5,
+      "village_name": "Nkowankowa",
+      "hazard_profile": "normal_humid",
+      "default_phone": "+27821000001",
+      "default_language": "ts",
+      "plots": [
+        {"crop_type": "tomato", "area_ha": 1.8, "planting_days_ago": 42, "notes": "Roma VF block near borehole"},
+        {"crop_type": "potato", "area_ha": 1.7, "planting_days_ago": 35, "notes": "Mondial lower terrace"}
+      ],
+      "initial_soil": {"ph": 5.2, "nitrogen": 34, "phosphorus": 19, "potassium": 135, "organic_matter": 1.9}
+    },
+    {
+      "slug": "za-kzn-midlands",
+      "country_iso": "ZA",
+      "region_code": null,
+      "name": "uMngeni Floodplain Mixed Farm",
+      "farm_type": "mixed",
+      "centroid_lat": -29.4776,
+      "centroid_lon": 30.2305,
+      "total_area_ha": 14.0,
+      "village_name": "Howick",
+      "hazard_profile": "flood_prone",
+      "default_phone": "+27821000002",
+      "default_language": "zu",
+      "plots": [
+        {"crop_type": "maize", "area_ha": 8.0, "planting_days_ago": 50, "notes": "Riverbank alluvial strip"},
+        {"crop_type": "potato", "area_ha": 4.0, "planting_days_ago": 28, "notes": "Upper slope"}
+      ],
+      "initial_soil": {"ph": 5.6, "nitrogen": 48, "phosphorus": 24, "potassium": 160, "organic_matter": 2.8}
+    },
+    {
+      "slug": "za-wc-swartland-grain",
+      "country_iso": "ZA",
+      "region_code": "ZA-WC",
+      "name": "Swartland Winter Grain Farm",
+      "farm_type": "commercial",
+      "centroid_lat": -33.4608,
+      "centroid_lon": 18.7271,
+      "total_area_ha": 85.0,
+      "village_name": "Malmesbury",
+      "hazard_profile": "winter_drought_watch",
+      "default_phone": "+27821000003",
+      "default_language": "en",
+      "plots": [
+        {"crop_type": "wheat", "area_ha": 40.0, "planting_days_ago": 60, "notes": "Winter rainfall dryland"},
+        {"crop_type": "barley", "area_ha": 25.0, "planting_days_ago": 55, "notes": "Malting barley block"},
+        {"crop_type": "canola", "area_ha": 20.0, "planting_days_ago": 58, "notes": "Rotation crop"}
+      ],
+      "initial_soil": {"ph": 6.4, "nitrogen": 42, "phosphorus": 23, "potassium": 125, "organic_matter": 1.6}
+    },
+    {
+      "slug": "ke-kiambu-smallholder",
+      "country_iso": "KE",
+      "region_code": null,
+      "name": "Kiambu Highland Plot",
+      "farm_type": "smallholder",
+      "centroid_lat": -1.1714,
+      "centroid_lon": 36.8356,
+      "total_area_ha": 1.6,
+      "village_name": "Limuru",
+      "hazard_profile": "normal_humid",
+      "default_phone": "+254711000001",
+      "default_language": "sw",
+      "plots": [
+        {"crop_type": "tomato", "area_ha": 0.8, "planting_days_ago": 38, "notes": "Open field Anna F1"},
+        {"crop_type": "potato", "area_ha": 0.8, "planting_days_ago": 44, "notes": "Shangi variety"}
+      ],
+      "initial_soil": {"ph": 5.3, "nitrogen": 38, "phosphorus": 21, "potassium": 145, "organic_matter": 2.6}
+    },
+    {
+      "slug": "ke-meru-smallholder",
+      "country_iso": "KE",
+      "region_code": null,
+      "name": "Meru Slopes Mixed Farm",
+      "farm_type": "smallholder",
+      "centroid_lat": 0.0463,
+      "centroid_lon": 37.6559,
+      "total_area_ha": 2.4,
+      "village_name": "Nkubu",
+      "hazard_profile": "drought_prone",
+      "default_phone": "+254711000002",
+      "default_language": "sw",
+      "plots": [
+        {"crop_type": "maize", "area_ha": 1.0, "planting_days_ago": 45, "notes": "Intercropped with beans"},
+        {"crop_type": "tea", "area_ha": 0.8, "planting_days_ago": 365, "notes": "Upper ridge"},
+        {"crop_type": "avocado", "area_ha": 0.6, "planting_days_ago": 730, "notes": "Hass young orchard"}
+      ],
+      "initial_soil": {"ph": 5.1, "nitrogen": 46, "phosphorus": 19, "potassium": 130, "organic_matter": 3.1}
+    },
+    {
+      "slug": "mz-nampula-smallholder",
+      "country_iso": "MZ",
+      "region_code": null,
+      "name": "Nampula Machamba Familiar",
+      "farm_type": "smallholder",
+      "centroid_lat": -15.1165,
+      "centroid_lon": 39.2666,
+      "total_area_ha": 2.2,
+      "village_name": "Rapale",
+      "hazard_profile": "normal_dry",
+      "default_phone": "+258841000001",
+      "default_language": "pt",
+      "plots": [
+        {"crop_type": "cassava", "area_ha": 1.2, "planting_days_ago": 90, "notes": "Main food security block"},
+        {"crop_type": "maize", "area_ha": 1.0, "planting_days_ago": 40, "notes": "Rainfed plot"}
+      ],
+      "initial_soil": {"ph": 5.4, "nitrogen": 28, "phosphorus": 16, "potassium": 105, "organic_matter": 1.4}
+    },
+    {
+      "slug": "mz-sofala-smallholder",
+      "country_iso": "MZ",
+      "region_code": null,
+      "name": "Sofala Buzi Floodplain Farm",
+      "farm_type": "smallholder",
+      "centroid_lat": -19.8833,
+      "centroid_lon": 34.6000,
+      "total_area_ha": 3.0,
+      "village_name": "Buzi",
+      "hazard_profile": "flood_prone",
+      "default_phone": "+258841000002",
+      "default_language": "pt",
+      "plots": [
+        {"crop_type": "rice", "area_ha": 1.8, "planting_days_ago": 52, "notes": "Lowland paddy"},
+        {"crop_type": "cashew", "area_ha": 1.2, "planting_days_ago": 1095, "notes": "Higher sandy ridge"}
+      ],
+      "initial_soil": {"ph": 5.5, "nitrogen": 44, "phosphorus": 18, "potassium": 115, "organic_matter": 2.1}
+    },
+    {
+      "slug": "ng-oyo-smallholder",
+      "country_iso": "NG",
+      "region_code": null,
+      "name": "Oyo Oke-Ogun Smallholder",
+      "farm_type": "smallholder",
+      "centroid_lat": 7.8526,
+      "centroid_lon": 3.9312,
+      "total_area_ha": 4.0,
+      "village_name": "Iseyin",
+      "hazard_profile": "normal_humid",
+      "default_phone": "+2348031000001",
+      "default_language": "en",
+      "plots": [
+        {"crop_type": "cassava", "area_ha": 2.0, "planting_days_ago": 110, "notes": "TME 419 stems"},
+        {"crop_type": "yam", "area_ha": 1.0, "planting_days_ago": 70, "notes": "Mound ridges"},
+        {"crop_type": "maize", "area_ha": 1.0, "planting_days_ago": 35, "notes": "Early season"}
+      ],
+      "initial_soil": {"ph": 5.8, "nitrogen": 36, "phosphorus": 18, "potassium": 140, "organic_matter": 2.0}
+    },
+    {
+      "slug": "ng-kano-smallholder",
+      "country_iso": "NG",
+      "region_code": null,
+      "name": "Kano Kadawa Irrigated Farm",
+      "farm_type": "smallholder",
+      "centroid_lat": 11.6442,
+      "centroid_lon": 8.4319,
+      "total_area_ha": 2.8,
+      "village_name": "Kura",
+      "hazard_profile": "drought_prone",
+      "default_phone": "+2348031000002",
+      "default_language": "en",
+      "plots": [
+        {"crop_type": "tomato", "area_ha": 1.5, "planting_days_ago": 40, "notes": "UC82B furrow irrigated"},
+        {"crop_type": "maize", "area_ha": 1.3, "planting_days_ago": 48, "notes": "Drought-tolerant hybrid"}
+      ],
+      "initial_soil": {"ph": 6.3, "nitrogen": 32, "phosphorus": 20, "potassium": 130, "organic_matter": 1.3}
+    },
+    {
+      "slug": "et-oromia-smallholder",
+      "country_iso": "ET",
+      "region_code": null,
+      "name": "Oromia Arsi Highland Farm",
+      "farm_type": "smallholder",
+      "centroid_lat": 7.9560,
+      "centroid_lon": 39.1310,
+      "total_area_ha": 2.5,
+      "village_name": "Asella",
+      "hazard_profile": "normal_humid",
+      "default_phone": "+251911000001",
+      "default_language": "en",
+      "plots": [
+        {"crop_type": "wheat", "area_ha": 1.2, "planting_days_ago": 55, "notes": "Bread wheat terrace"},
+        {"crop_type": "maize", "area_ha": 0.8, "planting_days_ago": 46, "notes": "Homestead plot"},
+        {"crop_type": "coffee", "area_ha": 0.5, "planting_days_ago": 1460, "notes": "Shade-grown arabica"}
+      ],
+      "initial_soil": {"ph": 5.9, "nitrogen": 41, "phosphorus": 21, "potassium": 140, "organic_matter": 2.7}
+    },
+    {
+      "slug": "et-amhara-smallholder",
+      "country_iso": "ET",
+      "region_code": null,
+      "name": "Amhara Wollo Grain Plot",
+      "farm_type": "smallholder",
+      "centroid_lat": 11.1333,
+      "centroid_lon": 39.6333,
+      "total_area_ha": 1.9,
+      "village_name": "Dessie",
+      "hazard_profile": "drought_prone",
+      "default_phone": "+251911000002",
+      "default_language": "en",
+      "plots": [
+        {"crop_type": "sorghum", "area_ha": 1.1, "planting_days_ago": 50, "notes": "Rainfed slope"},
+        {"crop_type": "barley", "area_ha": 0.8, "planting_days_ago": 42, "notes": "Upper bench"}
+      ],
+      "initial_soil": {"ph": 6.2, "nitrogen": 29, "phosphorus": 16, "potassium": 95, "organic_matter": 1.4}
+    },
+    {
+      "slug": "tz-mbeya-smallholder",
+      "country_iso": "TZ",
+      "region_code": null,
+      "name": "Mbeya Southern Highlands Shamba",
+      "farm_type": "smallholder",
+      "centroid_lat": -8.9094,
+      "centroid_lon": 33.4608,
+      "total_area_ha": 3.2,
+      "village_name": "Mbarali",
+      "hazard_profile": "flood_prone",
+      "default_phone": "+255754100001",
+      "default_language": "sw",
+      "plots": [
+        {"crop_type": "maize", "area_ha": 1.6, "planting_days_ago": 44, "notes": "Highland hybrid"},
+        {"crop_type": "rice", "area_ha": 1.6, "planting_days_ago": 50, "notes": "Usangu valley paddy"}
+      ],
+      "initial_soil": {"ph": 5.7, "nitrogen": 43, "phosphorus": 19, "potassium": 125, "organic_matter": 2.2}
+    },
+    {
+      "slug": "tz-morogoro-smallholder",
+      "country_iso": "TZ",
+      "region_code": null,
+      "name": "Morogoro Kilosa Smallholder",
+      "farm_type": "smallholder",
+      "centroid_lat": -6.8333,
+      "centroid_lon": 36.9833,
+      "total_area_ha": 2.7,
+      "village_name": "Kilosa",
+      "hazard_profile": "normal_dry",
+      "default_phone": "+255754100002",
+      "default_language": "sw",
+      "plots": [
+        {"crop_type": "cassava", "area_ha": 1.5, "planting_days_ago": 85, "notes": "Improved cuttings"},
+        {"crop_type": "cotton", "area_ha": 1.2, "planting_days_ago": 48, "notes": "Cash crop strip"}
+      ],
+      "initial_soil": {"ph": 6.1, "nitrogen": 35, "phosphorus": 18, "potassium": 115, "organic_matter": 1.6}
+    }
+  ]
+}

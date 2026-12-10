@@ -1,0 +1,37 @@
+{
+  "iso_code": "TZ",
+  "name": "Tanzania",
+  "phone_prefix": "+255",
+  "phone_regex": "^\\+255[0-9]{9}$",
+  "currency": "TZS",
+  "currency_symbol": "TSh",
+  "met_authority": "Tanzania Meteorological Authority (TMA)",
+  "weather_source_priorities": [
+    "TMA",
+    "CHIRPS",
+    "Sentinel-1",
+    "Sentinel-2",
+    "SMAP"
+  ],
+  "ussd_gateway": {
+    "provider": "africas_talking",
+    "short_code": "*150*7945#",
+    "country_code": "TZ"
+  },
+  "hazard_thresholds": {
+    "flood_rain_24h_mm": 60.0,
+    "flood_rain_72h_mm": 115.0,
+    "flood_surface_water_change_pct": 17.0,
+    "drought_spi_threshold": -1.45,
+    "drought_soil_moisture_pct": 21.0,
+    "drought_ndvi_anomaly": -0.17,
+    "rainfall_regime": "unimodal_bimodal_east_africa"
+  },
+  "primary_crops": [
+    "maize",
+    "rice",
+    "cassava",
+    "cotton"
+  ],
+  "regions": {}
+}

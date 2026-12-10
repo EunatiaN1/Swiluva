@@ -1,0 +1,9 @@
+[Unit]
+Description=Run Swiluva pipeline every 6 hours (weather, NDVI, hazard zones, feed, outbreak, alerts)
+
+[Timer]
+OnCalendar=*-*-* 00,06,12,18:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

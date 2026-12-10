@@ -1,0 +1,38 @@
+{
+  "iso_code": "KE",
+  "name": "Kenya",
+  "phone_prefix": "+254",
+  "phone_regex": "^\\+254[0-9]{9}$",
+  "currency": "KES",
+  "currency_symbol": "KSh",
+  "met_authority": "Kenya Meteorological Department (KMD)",
+  "weather_source_priorities": [
+    "KMD",
+    "CHIRPS",
+    "Sentinel-1",
+    "Sentinel-2",
+    "SMAP"
+  ],
+  "ussd_gateway": {
+    "provider": "africas_talking",
+    "short_code": "*384*7945#",
+    "country_code": "KE"
+  },
+  "hazard_thresholds": {
+    "flood_rain_24h_mm": 55.0,
+    "flood_rain_72h_mm": 110.0,
+    "flood_surface_water_change_pct": 16.0,
+    "drought_spi_threshold": -1.4,
+    "drought_soil_moisture_pct": 24.0,
+    "drought_ndvi_anomaly": -0.16,
+    "rainfall_regime": "bimodal_long_short_rains"
+  },
+  "primary_crops": [
+    "tomato",
+    "potato",
+    "maize",
+    "tea",
+    "avocado"
+  ],
+  "regions": {}
+}

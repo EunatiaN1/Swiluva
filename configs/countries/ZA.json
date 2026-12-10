@@ -1,0 +1,68 @@
+{
+  "iso_code": "ZA",
+  "name": "South Africa",
+  "phone_prefix": "+27",
+  "phone_regex": "^\\+27[0-9]{9}$",
+  "currency": "ZAR",
+  "currency_symbol": "R",
+  "met_authority": "South African Weather Service (SAWS)",
+  "weather_source_priorities": [
+    "SAWS",
+    "CHIRPS",
+    "Sentinel-1",
+    "Sentinel-2",
+    "SMAP"
+  ],
+  "ussd_gateway": {
+    "provider": "africas_talking",
+    "short_code": "*120*7945#",
+    "country_code": "ZA"
+  },
+  "hazard_thresholds": {
+    "flood_rain_24h_mm": 65.0,
+    "flood_rain_72h_mm": 120.0,
+    "flood_surface_water_change_pct": 18.0,
+    "drought_spi_threshold": -1.5,
+    "drought_soil_moisture_pct": 22.0,
+    "drought_ndvi_anomaly": -0.18,
+    "rainfall_regime": "summer_rainfall"
+  },
+  "primary_crops": [
+    "tomato",
+    "potato",
+    "maize",
+    "citrus"
+  ],
+  "regions": {
+    "western_cape": {
+      "region_code": "ZA-WC",
+      "name": "Western Cape",
+      "met_authority": "South African Weather Service (SAWS) — Western Cape",
+      "weather_source_priorities": [
+        "SAWS_WC",
+        "CHIRPS",
+        "Sentinel-2",
+        "SMAP",
+        "Sentinel-1"
+      ],
+      "hazard_thresholds": {
+        "flood_rain_24h_mm": 45.0,
+        "flood_rain_72h_mm": 85.0,
+        "flood_surface_water_change_pct": 14.0,
+        "drought_spi_threshold": -1.2,
+        "drought_soil_moisture_pct": 26.0,
+        "drought_ndvi_anomaly": -0.14,
+        "rainfall_regime": "winter_rainfall_mediterranean",
+        "winter_baseline_months": [5, 6, 7, 8, 9]
+      },
+      "primary_crops": [
+        "wheat",
+        "barley",
+        "canola",
+        "deciduous_fruit",
+        "wine_grapes"
+      ],
+      "notes": "Winter rainfall region (May–Sep). Drought baseline intentionally calibrated to winter precipitation deficit rather than summer rainfall norms."
+    }
+  }
+}

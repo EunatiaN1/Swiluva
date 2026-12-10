@@ -1,0 +1,87 @@
+# Swiluva Full Stack — Verified linux/arm64 compatible for Oracle Cloud Always Free Ampere A1 (2 OCPU / 12 GB RAM)
+services:
+  db:
+    image: timescale/timescaledb-ha:pg16
+    platform: linux/arm64
+    container_name: swiluva-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-swiluva}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-swiluva_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-swiluva}
+    volumes:
+      - pgdata:/home/postgres/pgdata/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-swiluva} -d ${POSTGRES_DB:-swiluva}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    platform: linux/arm64
+    container_name: swiluva-redis
+    restart: unless-stopped
+    command: ["redis-server", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru"]
+
+  inference:
+    build:
+      context: ./inference
+      dockerfile: Dockerfile
+    container_name: swiluva-inference
+    restart: unless-stopped
+    environment:
+      MODEL_BACKBONE: mobilenetv3_small_100
+      SOFTMAX_TEMPERATURE: "1.15"
+    expose:
+      - "8001"
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: swiluva-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-swiluva}:${POSTGRES_PASSWORD:-swiluva_pass}@db:5432/${POSTGRES_DB:-swiluva}
+      REDIS_URL: redis://redis:6379/0
+      INFERENCE_SERVICE_URL: http://inference:8001
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      inference:
+        condition: service_started
+    expose:
+      - "8000"
+
+  web-admin:
+    build:
+      context: .
+      dockerfile: web-admin/Dockerfile
+    container_name: swiluva-web-admin
+    restart: unless-stopped
+    expose:
+      - "80"
+
+  nginx:
+    image: nginx:1.27-alpine
+    platform: linux/arm64
+    container_name: swiluva-nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/nginx/swiluva.conf:/etc/nginx/conf.d/default.conf:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro
+      - /var/www/certbot:/var/www/certbot:ro
+    depends_on:
+      - backend
+      - web-admin
+
+volumes:
+  pgdata:

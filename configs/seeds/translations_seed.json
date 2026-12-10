@@ -1,0 +1,4887 @@
+{
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "native_name": "English",
+      "tts_available": true,
+      "active": true
+    },
+    {
+      "code": "sw",
+      "name": "Swahili",
+      "native_name": "Kiswahili",
+      "tts_available": true,
+      "active": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "native_name": "Français",
+      "tts_available": true,
+      "active": true
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "native_name": "Português",
+      "tts_available": true,
+      "active": true
+    },
+    {
+      "code": "ts",
+      "name": "Xitsonga",
+      "native_name": "Xitsonga",
+      "tts_available": false,
+      "active": true
+    },
+    {
+      "code": "zu",
+      "name": "isiZulu",
+      "native_name": "isiZulu",
+      "tts_available": true,
+      "active": true
+    },
+    {
+      "code": "st",
+      "name": "Sesotho",
+      "native_name": "Sesotho",
+      "tts_available": true,
+      "active": true
+    }
+  ],
+  "translations": [
+    {
+      "string_id": "app.name",
+      "language_code": "en",
+      "text": "Swiluva"
+    },
+    {
+      "string_id": "app.name",
+      "language_code": "sw",
+      "text": "Swiluva"
+    },
+    {
+      "string_id": "app.name",
+      "language_code": "fr",
+      "text": "Swiluva"
+    },
+    {
+      "string_id": "app.name",
+      "language_code": "pt",
+      "text": "Swiluva"
+    },
+    {
+      "string_id": "app.name",
+      "language_code": "ts",
+      "text": "Swiluva"
+    },
+    {
+      "string_id": "app.name",
+      "language_code": "zu",
+      "text": "Swiluva"
+    },
+    {
+      "string_id": "app.name",
+      "language_code": "st",
+      "text": "Swiluva"
+    },
+    {
+      "string_id": "app.tagline",
+      "language_code": "en",
+      "text": "Your unified climate & farm assistant"
+    },
+    {
+      "string_id": "app.tagline",
+      "language_code": "sw",
+      "text": "Msaidizi wako wa hali ya hewa na shamba"
+    },
+    {
+      "string_id": "app.tagline",
+      "language_code": "fr",
+      "text": "Votre assistant unifié climat et ferme"
+    },
+    {
+      "string_id": "app.tagline",
+      "language_code": "pt",
+      "text": "O seu assistente unificado de clima e machamba"
+    },
+    {
+      "string_id": "app.tagline",
+      "language_code": "ts",
+      "text": "Mupfuni wa wena wa maxelo ni purasi"
+    },
+    {
+      "string_id": "app.tagline",
+      "language_code": "zu",
+      "text": "Umsizi wakho wesimo sezulu nepulazi"
+    },
+    {
+      "string_id": "app.tagline",
+      "language_code": "st",
+      "text": "Mothusi wa hao wa boemo ba leholimo le polasi"
+    },
+    {
+      "string_id": "nav.home_feed",
+      "language_code": "en",
+      "text": "Your Farm This Week"
+    },
+    {
+      "string_id": "nav.home_feed",
+      "language_code": "sw",
+      "text": "Shamba Lako Wiki Hii"
+    },
+    {
+      "string_id": "nav.home_feed",
+      "language_code": "fr",
+      "text": "Votre Ferme Cette Semaine"
+    },
+    {
+      "string_id": "nav.home_feed",
+      "language_code": "pt",
+      "text": "A Sua Machamba Esta Semana"
+    },
+    {
+      "string_id": "nav.home_feed",
+      "language_code": "ts",
+      "text": "Purasi Ra Wena Vhiki Leri"
+    },
+    {
+      "string_id": "nav.home_feed",
+      "language_code": "zu",
+      "text": "Ipulazi Lakho Kuleli Viki"
+    },
+    {
+      "string_id": "nav.home_feed",
+      "language_code": "st",
+      "text": "Polasi Ya Hao Bekeng Ena"
+    },
+    {
+      "string_id": "nav.ask_swiluva",
+      "language_code": "en",
+      "text": "Ask Swiluva"
+    },
+    {
+      "string_id": "nav.ask_swiluva",
+      "language_code": "sw",
+      "text": "Uliza Swiluva"
+    },
+    {
+      "string_id": "nav.ask_swiluva",
+      "language_code": "fr",
+      "text": "Demander à Swiluva"
+    },
+    {
+      "string_id": "nav.ask_swiluva",
+      "language_code": "pt",
+      "text": "Perguntar ao Swiluva"
+    },
+    {
+      "string_id": "nav.ask_swiluva",
+      "language_code": "ts",
+      "text": "Vutisa Swiluva"
+    },
+    {
+      "string_id": "nav.ask_swiluva",
+      "language_code": "zu",
+      "text": "Buza uSwiluva"
+    },
+    {
+      "string_id": "nav.ask_swiluva",
+      "language_code": "st",
+      "text": "Botsa Swiluva"
+    },
+    {
+      "string_id": "nav.profile",
+      "language_code": "en",
+      "text": "Farm Profile"
+    },
+    {
+      "string_id": "nav.profile",
+      "language_code": "sw",
+      "text": "Wasifu wa Shamba"
+    },
+    {
+      "string_id": "nav.profile",
+      "language_code": "fr",
+      "text": "Profil de la Ferme"
+    },
+    {
+      "string_id": "nav.profile",
+      "language_code": "pt",
+      "text": "Perfil da Machamba"
+    },
+    {
+      "string_id": "nav.profile",
+      "language_code": "ts",
+      "text": "Xitirhisiwa xa Purasi"
+    },
+    {
+      "string_id": "nav.profile",
+      "language_code": "zu",
+      "text": "Iphrofayela Yepulazi"
+    },
+    {
+      "string_id": "nav.profile",
+      "language_code": "st",
+      "text": "Profaele Ya Polasi"
+    },
+    {
+      "string_id": "disclaimer.disease_screening",
+      "language_code": "en",
+      "text": "This is not a laboratory diagnosis. Confirm with an extension officer before applying chemicals."
+    },
+    {
+      "string_id": "disclaimer.disease_screening",
+      "language_code": "sw",
+      "text": "Huu si uchunguzi wa maabara. Thibitisha na afisa ugani kabla ya kutumia kemikali."
+    },
+    {
+      "string_id": "disclaimer.disease_screening",
+      "language_code": "fr",
+      "text": "Ceci n'est pas un diagnostic de laboratoire. Confirmez avec un vulgarisateur agricole avant d'appliquer des produits chimiques."
+    },
+    {
+      "string_id": "disclaimer.disease_screening",
+      "language_code": "pt",
+      "text": "Isto não é um diagnóstico laboratorial. Confirme com um extensionista antes de aplicar químicos."
+    },
+    {
+      "string_id": "disclaimer.disease_screening",
+      "language_code": "ts",
+      "text": "Leswi a hi xikambelo xa le laboratorini. Tiyisisa ni mutirhi wa vurimi u nga si chela mirhi ya tikhemikhali."
+    },
+    {
+      "string_id": "disclaimer.disease_screening",
+      "language_code": "zu",
+      "text": "Lokhu akukhona ukuxilongwa kwaselabhorethri. Qinisekisa nomeluleki wezolimo ngaphambi kokusebenzisa amakhemikhali."
+    },
+    {
+      "string_id": "disclaimer.disease_screening",
+      "language_code": "st",
+      "text": "Hona ha se tlhahlobo ya laboratori. Netefatsa le mohlanka wa temo pele o sebedisa dikhemikhale."
+    },
+    {
+      "string_id": "disclaimer.soil_no_photo",
+      "language_code": "en",
+      "text": "Soil pH and NPK cannot be determined from a photograph. Enter lab values manually or attach your lab report."
+    },
+    {
+      "string_id": "disclaimer.soil_no_photo",
+      "language_code": "sw",
+      "text": "pH ya udongo na NPK haziwezi kujulikana kwa picha. Ingiza vipimo vya maabara mwenyewe au ambatanisha ripoti."
+    },
+    {
+      "string_id": "disclaimer.soil_no_photo",
+      "language_code": "fr",
+      "text": "Le pH et le NPK du sol ne peuvent pas être déterminés à partir d'une photo. Saisissez les valeurs manuellement ou joignez le rapport."
+    },
+    {
+      "string_id": "disclaimer.soil_no_photo",
+      "language_code": "pt",
+      "text": "O pH e NPK do solo não podem ser determinados por fotografia. Introduza os valores manualmente ou anexe o relatório."
+    },
+    {
+      "string_id": "disclaimer.soil_no_photo",
+      "language_code": "ts",
+      "text": "pH na NPK ya misava a swi nge kamberiwi hi xifaniso. Nghenisa tinhlayo hi voko kumbe u hoxa xiviko xa laboratori."
+    },
+    {
+      "string_id": "disclaimer.soil_no_photo",
+      "language_code": "zu",
+      "text": "I-pH yenhlabathi ne-NPK ngeke kutholakale ngesithombe. Faka izilinganiso ngesandla noma namathisela umbiko welab."
+    },
+    {
+      "string_id": "disclaimer.soil_no_photo",
+      "language_code": "st",
+      "text": "pH le NPK ya mobu di ke ke tsa tsejwa ka senepe. Kenya dipalo ka letsoho kapa o kenye tlaleho ya laboratori."
+    },
+    {
+      "string_id": "disclaimer.not_official_warning",
+      "language_code": "en",
+      "text": "Swiluva is not an official warning authority. This is supplementary farm-level risk information; follow your national meteorological service for official warnings."
+    },
+    {
+      "string_id": "disclaimer.not_official_warning",
+      "language_code": "sw",
+      "text": "Swiluva si mamlaka rasmi ya tahadhari. Hizi ni taarifa za nyongeza za hatari shambani; fuata mamlaka ya hali ya hewa ya taifa."
+    },
+    {
+      "string_id": "disclaimer.not_official_warning",
+      "language_code": "fr",
+      "text": "Swiluva n'est pas une autorité d'alerte officielle. Ce sont des informations de risque complémentaires ; suivez votre service météorologique national."
+    },
+    {
+      "string_id": "disclaimer.not_official_warning",
+      "language_code": "pt",
+      "text": "O Swiluva não é uma autoridade oficial de aviso. Esta é informação complementar de risco agrícola; siga o serviço meteorológico nacional."
+    },
+    {
+      "string_id": "disclaimer.not_official_warning",
+      "language_code": "ts",
+      "text": "Swiluva a hi vulawuri bya ximfumo bya switsundzuxo. Leswi i mahungu yo engetela ya khombo epurasini; landzela ndzawulo ya maxelo ya tiko."
+    },
+    {
+      "string_id": "disclaimer.not_official_warning",
+      "language_code": "zu",
+      "text": "USwiluva akuyona igunya elisemthethweni lesexwayiso. Lolu ulwazi olwengeziwe lwengozi epulazini; landela isikhungo sezulu sikazwelonke."
+    },
+    {
+      "string_id": "disclaimer.not_official_warning",
+      "language_code": "st",
+      "text": "Swiluva ha se bolaodi ba semmuso ba temoso. Tsena ke dintlha tse tlatselletsang tsa kotsi polasing; latela tshebeletso ya leholimo ya naha."
+    },
+    {
+      "string_id": "disclaimer.heatmap_probabilistic",
+      "language_code": "en",
+      "text": "Heat maps show hazard likelihood and exposure (elevated risk / monitor conditions), not guaranteed predictions."
+    },
+    {
+      "string_id": "disclaimer.heatmap_probabilistic",
+      "language_code": "sw",
+      "text": "Ramani za hatari zinaonyesha uwezekano wa hatari na uwezekano wa kuathirika, si utabiri wa uhakika."
+    },
+    {
+      "string_id": "disclaimer.heatmap_probabilistic",
+      "language_code": "fr",
+      "text": "Les cartes de chaleur montrent la probabilité et l'exposition aux risques, et non des prédictions garanties."
+    },
+    {
+      "string_id": "disclaimer.heatmap_probabilistic",
+      "language_code": "pt",
+      "text": "Os mapas de risco mostram a probabilidade e exposição a perigos, não previsões garantidas."
+    },
+    {
+      "string_id": "disclaimer.heatmap_probabilistic",
+      "language_code": "ts",
+      "text": "Mimepe ya khombo yi komba ku koteka ka khombo, ku nga ri vuvhumbi lebyi tiyisisiweke."
+    },
+    {
+      "string_id": "disclaimer.heatmap_probabilistic",
+      "language_code": "zu",
+      "text": "Amamephu engozi akhombisa amathuba nobungozi, hhayi izibikezelo eziqinisekisiwe."
+    },
+    {
+      "string_id": "disclaimer.heatmap_probabilistic",
+      "language_code": "st",
+      "text": "Dimmapa tsa kotsi di bontsha menyetla ya kotsi, eseng dipolelo tse tiisitsoeng."
+    },
+    {
+      "string_id": "disclaimer.gemini_confidence",
+      "language_code": "en",
+      "text": "AI self-assessment, for reference only."
+    },
+    {
+      "string_id": "disclaimer.gemini_confidence",
+      "language_code": "sw",
+      "text": "Tathmini ya AI yenyewe, kwa rejea tu."
+    },
+    {
+      "string_id": "disclaimer.gemini_confidence",
+      "language_code": "fr",
+      "text": "Auto-évaluation IA, à titre indicatif uniquement."
+    },
+    {
+      "string_id": "disclaimer.gemini_confidence",
+      "language_code": "pt",
+      "text": "Autoavaliação de IA, apenas para referência."
+    },
+    {
+      "string_id": "disclaimer.gemini_confidence",
+      "language_code": "ts",
+      "text": "Nhlahluvo wa AI, wo tirhisiwa tanihi xikombiso ntsena."
+    },
+    {
+      "string_id": "disclaimer.gemini_confidence",
+      "language_code": "zu",
+      "text": "Ukuzihlola kwe-AI, njengereferensi kuphela."
+    },
+    {
+      "string_id": "disclaimer.gemini_confidence",
+      "language_code": "st",
+      "text": "Boitlhatlhobo ba AI, e le referense feela."
+    },
+    {
+      "string_id": "consent.gemini_title",
+      "language_code": "en",
+      "text": "Optional AI Phrasing Consent"
+    },
+    {
+      "string_id": "consent.gemini_title",
+      "language_code": "sw",
+      "text": "Idhini ya Hiari ya AI"
+    },
+    {
+      "string_id": "consent.gemini_title",
+      "language_code": "fr",
+      "text": "Consentement optionnel pour l'IA"
+    },
+    {
+      "string_id": "consent.gemini_title",
+      "language_code": "pt",
+      "text": "Consentimento Opcional de IA"
+    },
+    {
+      "string_id": "consent.gemini_title",
+      "language_code": "ts",
+      "text": "Mpfumelelo wa AI wo Tiendlela"
+    },
+    {
+      "string_id": "consent.gemini_title",
+      "language_code": "zu",
+      "text": "Imvume Yokuzikhethela ye-AI"
+    },
+    {
+      "string_id": "consent.gemini_title",
+      "language_code": "st",
+      "text": "Tumello ya Boikgethelo ya AI"
+    },
+    {
+      "string_id": "consent.gemini_body",
+      "language_code": "en",
+      "text": "Your leaf photo and questions will be sent to Google Gemini for additional advice. Purpose: natural-language explanations and follow-up Q&A. You can decline and still use all core Swiluva features."
+    },
+    {
+      "string_id": "consent.gemini_body",
+      "language_code": "sw",
+      "text": "Picha yako ya jani na maswali yako vitatumwa kwa Google Gemini kwa ushauri wa ziada. Unaweza kukataa na bado kutumia huduma zote kuu za Swiluva."
+    },
+    {
+      "string_id": "consent.gemini_body",
+      "language_code": "fr",
+      "text": "Votre photo de feuille et vos questions seront envoyées à Google Gemini pour des conseils supplémentaires. Vous pouvez refuser sans perdre l'accès aux fonctions principales."
+    },
+    {
+      "string_id": "consent.gemini_body",
+      "language_code": "pt",
+      "text": "A sua foto da folha e perguntas serão enviadas ao Google Gemini para aconselhamento adicional. Pode recusar sem perder acesso às funções principais."
+    },
+    {
+      "string_id": "consent.gemini_body",
+      "language_code": "ts",
+      "text": "Xifaniso xa tluka ra wena ni swivutiso swi ta rhumeriwa eka Google Gemini ku kuma switsundzuxo swin'wana. U nga ala kambe u ya emahlweni u tirhisa Swiluva."
+    },
+    {
+      "string_id": "consent.gemini_body",
+      "language_code": "zu",
+      "text": "Isithombe sakho seqabunga nemibuzo kuzothunyelwa ku-Google Gemini ukuze uthole iseluleko esengeziwe. Ungenqaba kodwa uqhubeke usebenzisa zonke izici eziyisisekelo."
+    },
+    {
+      "string_id": "consent.gemini_body",
+      "language_code": "st",
+      "text": "Senepe sa hao sa lehlaku le dipotso di tla romellwa ho Google Gemini bakeng sa keletso e eketsehileng. O ka hana mme wa ntse o sebedisa Swiluva."
+    },
+    {
+      "string_id": "consent.accept",
+      "language_code": "en",
+      "text": "Allow AI Advice"
+    },
+    {
+      "string_id": "consent.accept",
+      "language_code": "sw",
+      "text": "Ruhusu Ushauri wa AI"
+    },
+    {
+      "string_id": "consent.accept",
+      "language_code": "fr",
+      "text": "Autoriser l'IA"
+    },
+    {
+      "string_id": "consent.accept",
+      "language_code": "pt",
+      "text": "Permitir Conselho de IA"
+    },
+    {
+      "string_id": "consent.accept",
+      "language_code": "ts",
+      "text": "Pfumelela AI"
+    },
+    {
+      "string_id": "consent.accept",
+      "language_code": "zu",
+      "text": "Vumela i-AI"
+    },
+    {
+      "string_id": "consent.accept",
+      "language_code": "st",
+      "text": "Dumella AI"
+    },
+    {
+      "string_id": "consent.decline",
+      "language_code": "en",
+      "text": "Continue Without AI"
+    },
+    {
+      "string_id": "consent.decline",
+      "language_code": "sw",
+      "text": "Endelea Bila AI"
+    },
+    {
+      "string_id": "consent.decline",
+      "language_code": "fr",
+      "text": "Continuer sans IA"
+    },
+    {
+      "string_id": "consent.decline",
+      "language_code": "pt",
+      "text": "Continuar Sem IA"
+    },
+    {
+      "string_id": "consent.decline",
+      "language_code": "ts",
+      "text": "Ya Emahlweni Handle ka AI"
+    },
+    {
+      "string_id": "consent.decline",
+      "language_code": "zu",
+      "text": "Qhubeka Ngaphandle kwe-AI"
+    },
+    {
+      "string_id": "consent.decline",
+      "language_code": "st",
+      "text": "Tswela Pele Ntle le AI"
+    },
+    {
+      "string_id": "onboarding.welcome",
+      "language_code": "en",
+      "text": "Swiluva watches your weather, soil, and crops to give you one clear weekly plan."
+    },
+    {
+      "string_id": "onboarding.welcome",
+      "language_code": "sw",
+      "text": "Swiluva hufuatilia hali ya hewa, udongo, na mazao yako kukupa mpango mmoja wazi wa wiki."
+    },
+    {
+      "string_id": "onboarding.welcome",
+      "language_code": "fr",
+      "text": "Swiluva suit votre météo, sol et cultures pour vous donner un plan hebdomadaire clair."
+    },
+    {
+      "string_id": "onboarding.welcome",
+      "language_code": "pt",
+      "text": "O Swiluva acompanha o clima, solo e culturas para lhe dar um plano semanal claro."
+    },
+    {
+      "string_id": "onboarding.welcome",
+      "language_code": "ts",
+      "text": "Swiluva yi languta maxelo, misava ni swimilani swa wena ku ku nyika pulani yin'we ya vhiki."
+    },
+    {
+      "string_id": "onboarding.welcome",
+      "language_code": "zu",
+      "text": "USwiluva ubheka isimo sezulu, inhlabathi nezitshalo zakho ukukunika uhlelo olulodwa lweviki."
+    },
+    {
+      "string_id": "onboarding.welcome",
+      "language_code": "st",
+      "text": "Swiluva e sheba boemo ba leholimo, mobu le dijalo tsa hao ho o fa moralo o le mong wa beke."
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_title",
+      "language_code": "en",
+      "text": "How to photograph a leaf"
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_title",
+      "language_code": "sw",
+      "text": "Jinsi ya kupiga picha jani"
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_title",
+      "language_code": "fr",
+      "text": "Comment photographier une feuille"
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_title",
+      "language_code": "pt",
+      "text": "Como fotografar uma folha"
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_title",
+      "language_code": "ts",
+      "text": "Ndlela yo teka xifaniso xa tluka"
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_title",
+      "language_code": "zu",
+      "text": "Indlela yokuthatha isithombe seqabunga"
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_title",
+      "language_code": "st",
+      "text": "Mokgwa wa ho nka senepe sa lehlaku"
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_steps",
+      "language_code": "en",
+      "text": "1. Hold phone 20 cm from one leaf. 2. Use natural daylight, avoid harsh shadows. 3. Fill the frame with the spotted area and keep steady."
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_steps",
+      "language_code": "sw",
+      "text": "1. Shika simu sentimita 20 kutoka jani moja. 2. Tumia mwanga wa mchana, epuka vivuli vikali. 3. Jaza fremu na eneo lenye madoa."
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_steps",
+      "language_code": "fr",
+      "text": "1. Tenez le téléphone à 20 cm d'une feuille. 2. Utilisez la lumière du jour sans ombre dure. 3. Cadrez la zone tachée sans bouger."
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_steps",
+      "language_code": "pt",
+      "text": "1. Segure o telemóvel a 20 cm de uma folha. 2. Use luz natural, evite sombras fortes. 3. Enquadre a área afetada com firmeza."
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_steps",
+      "language_code": "ts",
+      "text": "1. Khoma riqingho 20 cm ku suka eka tluka rin'we. 2. Tirhisa ku vonakala ka siku. 3. Kombisa laha ku nga ni mavala u nga tsekatseki."
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_steps",
+      "language_code": "zu",
+      "text": "1. Bamba ifoni ngo-20 cm eqabungwini elilodwa. 2. Sebenzisa ukukhanya kwemini. 3. Gcwalisa isithombe ngendawo enamabala unganyakazi."
+    },
+    {
+      "string_id": "onboarding.photo_tutorial_steps",
+      "language_code": "st",
+      "text": "1. Tshwara founu 20 cm ho tloha lehlakung le le leng. 2. Sebedisa lesedi la motsheare. 3. Tsepamisa sebaka se nang le matheba."
+    },
+    {
+      "string_id": "onboarding.select_language",
+      "language_code": "en",
+      "text": "Choose your language"
+    },
+    {
+      "string_id": "onboarding.select_language",
+      "language_code": "sw",
+      "text": "Chagua lugha yako"
+    },
+    {
+      "string_id": "onboarding.select_language",
+      "language_code": "fr",
+      "text": "Choisissez votre langue"
+    },
+    {
+      "string_id": "onboarding.select_language",
+      "language_code": "pt",
+      "text": "Escolha o seu idioma"
+    },
+    {
+      "string_id": "onboarding.select_language",
+      "language_code": "ts",
+      "text": "Hlawula ririmi ra wena"
+    },
+    {
+      "string_id": "onboarding.select_language",
+      "language_code": "zu",
+      "text": "Khetha ulimi lwakho"
+    },
+    {
+      "string_id": "onboarding.select_language",
+      "language_code": "st",
+      "text": "Kgetha puo ya hao"
+    },
+    {
+      "string_id": "onboarding.get_started",
+      "language_code": "en",
+      "text": "Continue to Your Farm"
+    },
+    {
+      "string_id": "onboarding.get_started",
+      "language_code": "sw",
+      "text": "Endelea kwenye Shamba Lako"
+    },
+    {
+      "string_id": "onboarding.get_started",
+      "language_code": "fr",
+      "text": "Continuer vers Votre Ferme"
+    },
+    {
+      "string_id": "onboarding.get_started",
+      "language_code": "pt",
+      "text": "Continuar para a Machamba"
+    },
+    {
+      "string_id": "onboarding.get_started",
+      "language_code": "ts",
+      "text": "Nghena ePurasini ra Wena"
+    },
+    {
+      "string_id": "onboarding.get_started",
+      "language_code": "zu",
+      "text": "Qhubeka uye Epulazini Lakho"
+    },
+    {
+      "string_id": "onboarding.get_started",
+      "language_code": "st",
+      "text": "Tswela Pele Polasing Ya Hao"
+    },
+    {
+      "string_id": "auth.phone_label",
+      "language_code": "en",
+      "text": "Phone number"
+    },
+    {
+      "string_id": "auth.phone_label",
+      "language_code": "sw",
+      "text": "Nambari ya simu"
+    },
+    {
+      "string_id": "auth.phone_label",
+      "language_code": "fr",
+      "text": "Numéro de téléphone"
+    },
+    {
+      "string_id": "auth.phone_label",
+      "language_code": "pt",
+      "text": "Número de telefone"
+    },
+    {
+      "string_id": "auth.phone_label",
+      "language_code": "ts",
+      "text": "Nomboro ya riqingho"
+    },
+    {
+      "string_id": "auth.phone_label",
+      "language_code": "zu",
+      "text": "Inombolo yocingo"
+    },
+    {
+      "string_id": "auth.phone_label",
+      "language_code": "st",
+      "text": "Nomoro ya mohala"
+    },
+    {
+      "string_id": "auth.otp_label",
+      "language_code": "en",
+      "text": "Verification code (OTP)"
+    },
+    {
+      "string_id": "auth.otp_label",
+      "language_code": "sw",
+      "text": "Nambari ya uthibitisho (OTP)"
+    },
+    {
+      "string_id": "auth.otp_label",
+      "language_code": "fr",
+      "text": "Code de vérification (OTP)"
+    },
+    {
+      "string_id": "auth.otp_label",
+      "language_code": "pt",
+      "text": "Código de verificação (OTP)"
+    },
+    {
+      "string_id": "auth.otp_label",
+      "language_code": "ts",
+      "text": "Khodi yo tiyisisa (OTP)"
+    },
+    {
+      "string_id": "auth.otp_label",
+      "language_code": "zu",
+      "text": "Ikhodi yokuqinisekisa (OTP)"
+    },
+    {
+      "string_id": "auth.otp_label",
+      "language_code": "st",
+      "text": "Khoutu ya netefatso (OTP)"
+    },
+    {
+      "string_id": "auth.send_otp",
+      "language_code": "en",
+      "text": "Send OTP"
+    },
+    {
+      "string_id": "auth.send_otp",
+      "language_code": "sw",
+      "text": "Tuma OTP"
+    },
+    {
+      "string_id": "auth.send_otp",
+      "language_code": "fr",
+      "text": "Envoyer OTP"
+    },
+    {
+      "string_id": "auth.send_otp",
+      "language_code": "pt",
+      "text": "Enviar OTP"
+    },
+    {
+      "string_id": "auth.send_otp",
+      "language_code": "ts",
+      "text": "Rhumela OTP"
+    },
+    {
+      "string_id": "auth.send_otp",
+      "language_code": "zu",
+      "text": "Thumela i-OTP"
+    },
+    {
+      "string_id": "auth.send_otp",
+      "language_code": "st",
+      "text": "Romela OTP"
+    },
+    {
+      "string_id": "auth.verify_login",
+      "language_code": "en",
+      "text": "Sign In"
+    },
+    {
+      "string_id": "auth.verify_login",
+      "language_code": "sw",
+      "text": "Ingia"
+    },
+    {
+      "string_id": "auth.verify_login",
+      "language_code": "fr",
+      "text": "Connexion"
+    },
+    {
+      "string_id": "auth.verify_login",
+      "language_code": "pt",
+      "text": "Entrar"
+    },
+    {
+      "string_id": "auth.verify_login",
+      "language_code": "ts",
+      "text": "Nghena"
+    },
+    {
+      "string_id": "auth.verify_login",
+      "language_code": "zu",
+      "text": "Ngena"
+    },
+    {
+      "string_id": "auth.verify_login",
+      "language_code": "st",
+      "text": "Kena"
+    },
+    {
+      "string_id": "auth.role_manager",
+      "language_code": "en",
+      "text": "Farm Manager"
+    },
+    {
+      "string_id": "auth.role_manager",
+      "language_code": "sw",
+      "text": "Meneja wa Shamba"
+    },
+    {
+      "string_id": "auth.role_manager",
+      "language_code": "fr",
+      "text": "Gestionnaire de ferme"
+    },
+    {
+      "string_id": "auth.role_manager",
+      "language_code": "pt",
+      "text": "Gestor da Machamba"
+    },
+    {
+      "string_id": "auth.role_manager",
+      "language_code": "ts",
+      "text": "Mufambisi wa Purasi"
+    },
+    {
+      "string_id": "auth.role_manager",
+      "language_code": "zu",
+      "text": "Umphathi Wepulazi"
+    },
+    {
+      "string_id": "auth.role_manager",
+      "language_code": "st",
+      "text": "Motsamaisi wa Polasi"
+    },
+    {
+      "string_id": "auth.role_worker",
+      "language_code": "en",
+      "text": "Agri Worker"
+    },
+    {
+      "string_id": "auth.role_worker",
+      "language_code": "sw",
+      "text": "Mfanyakazi wa Shamba"
+    },
+    {
+      "string_id": "auth.role_worker",
+      "language_code": "fr",
+      "text": "Ouvrier agricole"
+    },
+    {
+      "string_id": "auth.role_worker",
+      "language_code": "pt",
+      "text": "Trabalhador Agrícola"
+    },
+    {
+      "string_id": "auth.role_worker",
+      "language_code": "ts",
+      "text": "Mutirhi wa Purasi"
+    },
+    {
+      "string_id": "auth.role_worker",
+      "language_code": "zu",
+      "text": "Umsebenzi Wepulazi"
+    },
+    {
+      "string_id": "auth.role_worker",
+      "language_code": "st",
+      "text": "Mosebetsi wa Polasi"
+    },
+    {
+      "string_id": "auth.switch_profile",
+      "language_code": "en",
+      "text": "Switch Profile"
+    },
+    {
+      "string_id": "auth.switch_profile",
+      "language_code": "sw",
+      "text": "Badili Wasifu"
+    },
+    {
+      "string_id": "auth.switch_profile",
+      "language_code": "fr",
+      "text": "Changer de profil"
+    },
+    {
+      "string_id": "auth.switch_profile",
+      "language_code": "pt",
+      "text": "Trocar Perfil"
+    },
+    {
+      "string_id": "auth.switch_profile",
+      "language_code": "ts",
+      "text": "Cinca Xitirhisiwa"
+    },
+    {
+      "string_id": "auth.switch_profile",
+      "language_code": "zu",
+      "text": "Shintsha Iphrofayela"
+    },
+    {
+      "string_id": "auth.switch_profile",
+      "language_code": "st",
+      "text": "Fetola Profaele"
+    },
+    {
+      "string_id": "feed.done",
+      "language_code": "en",
+      "text": "Done"
+    },
+    {
+      "string_id": "feed.done",
+      "language_code": "sw",
+      "text": "Imekamilika"
+    },
+    {
+      "string_id": "feed.done",
+      "language_code": "fr",
+      "text": "Fait"
+    },
+    {
+      "string_id": "feed.done",
+      "language_code": "pt",
+      "text": "Feito"
+    },
+    {
+      "string_id": "feed.done",
+      "language_code": "ts",
+      "text": "Swi Endliwile"
+    },
+    {
+      "string_id": "feed.done",
+      "language_code": "zu",
+      "text": "Kwenziwe"
+    },
+    {
+      "string_id": "feed.done",
+      "language_code": "st",
+      "text": "Ho Feditsoe"
+    },
+    {
+      "string_id": "feed.listen",
+      "language_code": "en",
+      "text": "Listen"
+    },
+    {
+      "string_id": "feed.listen",
+      "language_code": "sw",
+      "text": "Sikiliza"
+    },
+    {
+      "string_id": "feed.listen",
+      "language_code": "fr",
+      "text": "Écouter"
+    },
+    {
+      "string_id": "feed.listen",
+      "language_code": "pt",
+      "text": "Ouvir"
+    },
+    {
+      "string_id": "feed.listen",
+      "language_code": "ts",
+      "text": "Yingisela"
+    },
+    {
+      "string_id": "feed.listen",
+      "language_code": "zu",
+      "text": "Lalela"
+    },
+    {
+      "string_id": "feed.listen",
+      "language_code": "st",
+      "text": "Mamela"
+    },
+    {
+      "string_id": "feed.share_whatsapp",
+      "language_code": "en",
+      "text": "WhatsApp"
+    },
+    {
+      "string_id": "feed.share_whatsapp",
+      "language_code": "sw",
+      "text": "WhatsApp"
+    },
+    {
+      "string_id": "feed.share_whatsapp",
+      "language_code": "fr",
+      "text": "WhatsApp"
+    },
+    {
+      "string_id": "feed.share_whatsapp",
+      "language_code": "pt",
+      "text": "WhatsApp"
+    },
+    {
+      "string_id": "feed.share_whatsapp",
+      "language_code": "ts",
+      "text": "WhatsApp"
+    },
+    {
+      "string_id": "feed.share_whatsapp",
+      "language_code": "zu",
+      "text": "WhatsApp"
+    },
+    {
+      "string_id": "feed.share_whatsapp",
+      "language_code": "st",
+      "text": "WhatsApp"
+    },
+    {
+      "string_id": "feed.offline_banner",
+      "language_code": "en",
+      "text": "Offline mode: showing cached farm plan. Photos will sync when connected."
+    },
+    {
+      "string_id": "feed.offline_banner",
+      "language_code": "sw",
+      "text": "Hali ya nje ya mtandao: inaonyesha mpango uliohifadhiwa."
+    },
+    {
+      "string_id": "feed.offline_banner",
+      "language_code": "fr",
+      "text": "Mode hors ligne : affichage du plan en cache."
+    },
+    {
+      "string_id": "feed.offline_banner",
+      "language_code": "pt",
+      "text": "Modo offline: a mostrar o plano guardado."
+    },
+    {
+      "string_id": "feed.offline_banner",
+      "language_code": "ts",
+      "text": "A ku na inthanete: ku kombiwa pulani leyi hlayisiweke."
+    },
+    {
+      "string_id": "feed.offline_banner",
+      "language_code": "zu",
+      "text": "Akukho inthanethi: kuboniswa uhlelo olugciniwe."
+    },
+    {
+      "string_id": "feed.offline_banner",
+      "language_code": "st",
+      "text": "Ha ho inthanete: ho bontshwa moralo o bolokilweng."
+    },
+    {
+      "string_id": "feed.type.action",
+      "language_code": "en",
+      "text": "Action"
+    },
+    {
+      "string_id": "feed.type.action",
+      "language_code": "sw",
+      "text": "Hatua"
+    },
+    {
+      "string_id": "feed.type.action",
+      "language_code": "fr",
+      "text": "Action"
+    },
+    {
+      "string_id": "feed.type.action",
+      "language_code": "pt",
+      "text": "Ação"
+    },
+    {
+      "string_id": "feed.type.action",
+      "language_code": "ts",
+      "text": "Xiendlo"
+    },
+    {
+      "string_id": "feed.type.action",
+      "language_code": "zu",
+      "text": "Isenzo"
+    },
+    {
+      "string_id": "feed.type.action",
+      "language_code": "st",
+      "text": "Ketso"
+    },
+    {
+      "string_id": "feed.type.alert",
+      "language_code": "en",
+      "text": "Alert"
+    },
+    {
+      "string_id": "feed.type.alert",
+      "language_code": "sw",
+      "text": "Tahadhari"
+    },
+    {
+      "string_id": "feed.type.alert",
+      "language_code": "fr",
+      "text": "Alerte"
+    },
+    {
+      "string_id": "feed.type.alert",
+      "language_code": "pt",
+      "text": "Alerta"
+    },
+    {
+      "string_id": "feed.type.alert",
+      "language_code": "ts",
+      "text": "Xitsundzuxo xa Khombo"
+    },
+    {
+      "string_id": "feed.type.alert",
+      "language_code": "zu",
+      "text": "Isexwayiso"
+    },
+    {
+      "string_id": "feed.type.alert",
+      "language_code": "st",
+      "text": "Temoso"
+    },
+    {
+      "string_id": "feed.type.advice",
+      "language_code": "en",
+      "text": "Advice"
+    },
+    {
+      "string_id": "feed.type.advice",
+      "language_code": "sw",
+      "text": "Ushauri"
+    },
+    {
+      "string_id": "feed.type.advice",
+      "language_code": "fr",
+      "text": "Conseil"
+    },
+    {
+      "string_id": "feed.type.advice",
+      "language_code": "pt",
+      "text": "Conselho"
+    },
+    {
+      "string_id": "feed.type.advice",
+      "language_code": "ts",
+      "text": "Xitsundzuxo"
+    },
+    {
+      "string_id": "feed.type.advice",
+      "language_code": "zu",
+      "text": "Iseluleko"
+    },
+    {
+      "string_id": "feed.type.advice",
+      "language_code": "st",
+      "text": "Keletso"
+    },
+    {
+      "string_id": "feed.type.insight",
+      "language_code": "en",
+      "text": "Insight"
+    },
+    {
+      "string_id": "feed.type.insight",
+      "language_code": "sw",
+      "text": "Ufahamu"
+    },
+    {
+      "string_id": "feed.type.insight",
+      "language_code": "fr",
+      "text": "Aperçu"
+    },
+    {
+      "string_id": "feed.type.insight",
+      "language_code": "pt",
+      "text": "Informação"
+    },
+    {
+      "string_id": "feed.type.insight",
+      "language_code": "ts",
+      "text": "Vutivi"
+    },
+    {
+      "string_id": "feed.type.insight",
+      "language_code": "zu",
+      "text": "Ulwazi"
+    },
+    {
+      "string_id": "feed.type.insight",
+      "language_code": "st",
+      "text": "Temoho"
+    },
+    {
+      "string_id": "tool.via_disease",
+      "language_code": "en",
+      "text": "via Disease Screening"
+    },
+    {
+      "string_id": "tool.via_disease",
+      "language_code": "sw",
+      "text": "kupitia Uchunguzi wa Magonjwa"
+    },
+    {
+      "string_id": "tool.via_disease",
+      "language_code": "fr",
+      "text": "via Dépistage Maladies"
+    },
+    {
+      "string_id": "tool.via_disease",
+      "language_code": "pt",
+      "text": "via Rastreio de Doenças"
+    },
+    {
+      "string_id": "tool.via_disease",
+      "language_code": "ts",
+      "text": "hi Xikambelo xa Mavabyi"
+    },
+    {
+      "string_id": "tool.via_disease",
+      "language_code": "zu",
+      "text": "ngokuhlola Izifo"
+    },
+    {
+      "string_id": "tool.via_disease",
+      "language_code": "st",
+      "text": "ka Tlhahlobo ya Mafu"
+    },
+    {
+      "string_id": "tool.via_soil",
+      "language_code": "en",
+      "text": "via Soil Analysis"
+    },
+    {
+      "string_id": "tool.via_soil",
+      "language_code": "sw",
+      "text": "kupitia Uchambuzi wa Udongo"
+    },
+    {
+      "string_id": "tool.via_soil",
+      "language_code": "fr",
+      "text": "via Analyse du Sol"
+    },
+    {
+      "string_id": "tool.via_soil",
+      "language_code": "pt",
+      "text": "via Análise do Solo"
+    },
+    {
+      "string_id": "tool.via_soil",
+      "language_code": "ts",
+      "text": "hi Nxopaxopo wa Misava"
+    },
+    {
+      "string_id": "tool.via_soil",
+      "language_code": "zu",
+      "text": "ngokuhlola Inhlabathi"
+    },
+    {
+      "string_id": "tool.via_soil",
+      "language_code": "st",
+      "text": "ka Tlhahlobo ya Mobu"
+    },
+    {
+      "string_id": "tool.via_hazard",
+      "language_code": "en",
+      "text": "via Hazard Engine"
+    },
+    {
+      "string_id": "tool.via_hazard",
+      "language_code": "sw",
+      "text": "kupitia Injini ya Hatari"
+    },
+    {
+      "string_id": "tool.via_hazard",
+      "language_code": "fr",
+      "text": "via Moteur de Risques"
+    },
+    {
+      "string_id": "tool.via_hazard",
+      "language_code": "pt",
+      "text": "via Motor de Riscos"
+    },
+    {
+      "string_id": "tool.via_hazard",
+      "language_code": "ts",
+      "text": "hi Xikambelo xa Makhombo"
+    },
+    {
+      "string_id": "tool.via_hazard",
+      "language_code": "zu",
+      "text": "ngesihloli Sezingozi"
+    },
+    {
+      "string_id": "tool.via_hazard",
+      "language_code": "st",
+      "text": "ka Enjene ya Dikotsi"
+    },
+    {
+      "string_id": "tool.via_weather",
+      "language_code": "en",
+      "text": "via Weather Engine"
+    },
+    {
+      "string_id": "tool.via_weather",
+      "language_code": "sw",
+      "text": "kupitia Injini ya Hali ya Hewa"
+    },
+    {
+      "string_id": "tool.via_weather",
+      "language_code": "fr",
+      "text": "via Moteur Météo"
+    },
+    {
+      "string_id": "tool.via_weather",
+      "language_code": "pt",
+      "text": "via Motor Meteorológico"
+    },
+    {
+      "string_id": "tool.via_weather",
+      "language_code": "ts",
+      "text": "hi Xikambelo xa Maxelo"
+    },
+    {
+      "string_id": "tool.via_weather",
+      "language_code": "zu",
+      "text": "ngesihloli Sezulu"
+    },
+    {
+      "string_id": "tool.via_weather",
+      "language_code": "st",
+      "text": "ka Enjene ya Leholimo"
+    },
+    {
+      "string_id": "chat.placeholder",
+      "language_code": "en",
+      "text": "Ask about your crops, soil, or weather..."
+    },
+    {
+      "string_id": "chat.placeholder",
+      "language_code": "sw",
+      "text": "Uliza kuhusu mazao, udongo, au hali ya hewa..."
+    },
+    {
+      "string_id": "chat.placeholder",
+      "language_code": "fr",
+      "text": "Posez une question sur vos cultures, sol ou météo..."
+    },
+    {
+      "string_id": "chat.placeholder",
+      "language_code": "pt",
+      "text": "Pergunte sobre culturas, solo ou clima..."
+    },
+    {
+      "string_id": "chat.placeholder",
+      "language_code": "ts",
+      "text": "Vutisa hi swimilani, misava kumbe maxelo..."
+    },
+    {
+      "string_id": "chat.placeholder",
+      "language_code": "zu",
+      "text": "Buza ngezitshalo, inhlabathi noma isimo sezulu..."
+    },
+    {
+      "string_id": "chat.placeholder",
+      "language_code": "st",
+      "text": "Botsa ka dijalo, mobu kapa boemo ba leholimo..."
+    },
+    {
+      "string_id": "chat.send",
+      "language_code": "en",
+      "text": "Ask"
+    },
+    {
+      "string_id": "chat.send",
+      "language_code": "sw",
+      "text": "Uliza"
+    },
+    {
+      "string_id": "chat.send",
+      "language_code": "fr",
+      "text": "Envoyer"
+    },
+    {
+      "string_id": "chat.send",
+      "language_code": "pt",
+      "text": "Enviar"
+    },
+    {
+      "string_id": "chat.send",
+      "language_code": "ts",
+      "text": "Vutisa"
+    },
+    {
+      "string_id": "chat.send",
+      "language_code": "zu",
+      "text": "Buza"
+    },
+    {
+      "string_id": "chat.send",
+      "language_code": "st",
+      "text": "Botsa"
+    },
+    {
+      "string_id": "chat.photo_button",
+      "language_code": "en",
+      "text": "Scan Leaf"
+    },
+    {
+      "string_id": "chat.photo_button",
+      "language_code": "sw",
+      "text": "Piga Picha Jani"
+    },
+    {
+      "string_id": "chat.photo_button",
+      "language_code": "fr",
+      "text": "Scanner Feuille"
+    },
+    {
+      "string_id": "chat.photo_button",
+      "language_code": "pt",
+      "text": "Fotografar Folha"
+    },
+    {
+      "string_id": "chat.photo_button",
+      "language_code": "ts",
+      "text": "Teka Xifaniso"
+    },
+    {
+      "string_id": "chat.photo_button",
+      "language_code": "zu",
+      "text": "Skena Iqabunga"
+    },
+    {
+      "string_id": "chat.photo_button",
+      "language_code": "st",
+      "text": "Nka Senepe"
+    },
+    {
+      "string_id": "chat.soil_button",
+      "language_code": "en",
+      "text": "Enter Soil"
+    },
+    {
+      "string_id": "chat.soil_button",
+      "language_code": "sw",
+      "text": "Ingiza Udongo"
+    },
+    {
+      "string_id": "chat.soil_button",
+      "language_code": "fr",
+      "text": "Saisir Sol"
+    },
+    {
+      "string_id": "chat.soil_button",
+      "language_code": "pt",
+      "text": "Dados do Solo"
+    },
+    {
+      "string_id": "chat.soil_button",
+      "language_code": "ts",
+      "text": "Nghenisa Misava"
+    },
+    {
+      "string_id": "chat.soil_button",
+      "language_code": "zu",
+      "text": "Faka Inhlabathi"
+    },
+    {
+      "string_id": "chat.soil_button",
+      "language_code": "st",
+      "text": "Kenya Mobu"
+    },
+    {
+      "string_id": "chat.risk_button",
+      "language_code": "en",
+      "text": "My Risk Map"
+    },
+    {
+      "string_id": "chat.risk_button",
+      "language_code": "sw",
+      "text": "Ramani ya Hatari"
+    },
+    {
+      "string_id": "chat.risk_button",
+      "language_code": "fr",
+      "text": "Carte des Risques"
+    },
+    {
+      "string_id": "chat.risk_button",
+      "language_code": "pt",
+      "text": "Mapa de Risco"
+    },
+    {
+      "string_id": "chat.risk_button",
+      "language_code": "ts",
+      "text": "Mepe wa Khombo"
+    },
+    {
+      "string_id": "chat.risk_button",
+      "language_code": "zu",
+      "text": "Imephu Yengozi"
+    },
+    {
+      "string_id": "chat.risk_button",
+      "language_code": "st",
+      "text": "Mmapa wa Kotsi"
+    },
+    {
+      "string_id": "harvest.prompt_title",
+      "language_code": "en",
+      "text": "Plot Marked Harvested"
+    },
+    {
+      "string_id": "harvest.prompt_title",
+      "language_code": "sw",
+      "text": "Shamba Limevunwa"
+    },
+    {
+      "string_id": "harvest.prompt_title",
+      "language_code": "fr",
+      "text": "Parcelle Récoltée"
+    },
+    {
+      "string_id": "harvest.prompt_title",
+      "language_code": "pt",
+      "text": "Parcela Colhida"
+    },
+    {
+      "string_id": "harvest.prompt_title",
+      "language_code": "ts",
+      "text": "Nsimu Yi Tshoveriwile"
+    },
+    {
+      "string_id": "harvest.prompt_title",
+      "language_code": "zu",
+      "text": "Isivuno Sibhalisiwe"
+    },
+    {
+      "string_id": "harvest.prompt_title",
+      "language_code": "st",
+      "text": "Tshimo e Kotutswe"
+    },
+    {
+      "string_id": "harvest.prompt_question",
+      "language_code": "en",
+      "text": "How much did you sell for? (Optional)"
+    },
+    {
+      "string_id": "harvest.prompt_question",
+      "language_code": "sw",
+      "text": "Uliuza kwa kiasi gani? (Hiari)"
+    },
+    {
+      "string_id": "harvest.prompt_question",
+      "language_code": "fr",
+      "text": "Combien avez-vous vendu ? (Optionnel)"
+    },
+    {
+      "string_id": "harvest.prompt_question",
+      "language_code": "pt",
+      "text": "Por quanto vendeu? (Opcional)"
+    },
+    {
+      "string_id": "harvest.prompt_question",
+      "language_code": "ts",
+      "text": "U xavise hi mali muni? (A swi bohi)"
+    },
+    {
+      "string_id": "harvest.prompt_question",
+      "language_code": "zu",
+      "text": "Udayise ngamalini? (Ukuzikhethela)"
+    },
+    {
+      "string_id": "harvest.prompt_question",
+      "language_code": "st",
+      "text": "O rekisitse ka bokae? (Boikgethelo)"
+    },
+    {
+      "string_id": "harvest.save",
+      "language_code": "en",
+      "text": "Save Harvest"
+    },
+    {
+      "string_id": "harvest.save",
+      "language_code": "sw",
+      "text": "Hifadhi Mavuno"
+    },
+    {
+      "string_id": "harvest.save",
+      "language_code": "fr",
+      "text": "Enregistrer"
+    },
+    {
+      "string_id": "harvest.save",
+      "language_code": "pt",
+      "text": "Guardar Colheita"
+    },
+    {
+      "string_id": "harvest.save",
+      "language_code": "ts",
+      "text": "Hlayisa Ntshovelo"
+    },
+    {
+      "string_id": "harvest.save",
+      "language_code": "zu",
+      "text": "Gcina Isivuno"
+    },
+    {
+      "string_id": "harvest.save",
+      "language_code": "st",
+      "text": "Boloka Kotulo"
+    },
+    {
+      "string_id": "feed_tpl.fungicide_before_rain",
+      "language_code": "en",
+      "text": "Apply protective fungicide to {crop} before expected rain ({rain_mm} mm in 48h). Confirm product with an extension officer."
+    },
+    {
+      "string_id": "feed_tpl.fungicide_before_rain",
+      "language_code": "sw",
+      "text": "Pulizia dawa ya ukungu kwenye {crop} kabla ya mvua ({rain_mm} mm ndani ya saa 48). Thibitisha na afisa ugani."
+    },
+    {
+      "string_id": "feed_tpl.fungicide_before_rain",
+      "language_code": "fr",
+      "text": "Appliquez un fongicide préventif sur {crop} avant la pluie ({rain_mm} mm en 48h). Confirmez avec un vulgarisateur."
+    },
+    {
+      "string_id": "feed_tpl.fungicide_before_rain",
+      "language_code": "pt",
+      "text": "Aplique fungicida preventivo em {crop} antes da chuva ({rain_mm} mm em 48h). Confirme com um extensionista."
+    },
+    {
+      "string_id": "feed_tpl.fungicide_before_rain",
+      "language_code": "ts",
+      "text": "Chela murhi wo sirhelela {crop} mpfula yi nga si na ({rain_mm} mm hi 48h). Tiyisisa ni mutirhi wa vurimi."
+    },
+    {
+      "string_id": "feed_tpl.fungicide_before_rain",
+      "language_code": "zu",
+      "text": "Fafaza umuthi wesikhunta ku-{crop} ngaphambi kwemvula ({rain_mm} mm nge-48h). Qinisekisa nomeluleki."
+    },
+    {
+      "string_id": "feed_tpl.fungicide_before_rain",
+      "language_code": "st",
+      "text": "Fafatsa sebolaya-fungus ho {crop} pele ho pula ({rain_mm} mm ka 48h). Netefatsa le mohlanka wa temo."
+    },
+    {
+      "string_id": "feed_tpl.heavy_rain_alert",
+      "language_code": "en",
+      "text": "Elevated flood risk: {rain_mm} mm rain forecast in 48h. Move livestock to higher ground, clear drainage channels, and secure feed stores."
+    },
+    {
+      "string_id": "feed_tpl.heavy_rain_alert",
+      "language_code": "sw",
+      "text": "Hatari ya mafuriko imeongezeka: mvua ya {rain_mm} mm inatarajiwa ndani ya saa 48. Hamisha mifugo juu, safisha mitaro, linda chakula cha mifugo."
+    },
+    {
+      "string_id": "feed_tpl.heavy_rain_alert",
+      "language_code": "fr",
+      "text": "Risque d'inondation élevé : {rain_mm} mm de pluie prévus en 48h. Déplacez le bétail en hauteur, nettoyez les drains et sécurisez les stocks."
+    },
+    {
+      "string_id": "feed_tpl.heavy_rain_alert",
+      "language_code": "pt",
+      "text": "Risco elevado de cheia: previsão de {rain_mm} mm em 48h. Mova o gado para terreno alto, limpe valas de drenagem e proteja rações."
+    },
+    {
+      "string_id": "feed_tpl.heavy_rain_alert",
+      "language_code": "ts",
+      "text": "Khombo ra ndhambi ri tlakukile: mpfula ya {rain_mm} mm yi languteriwa hi 48h. Susa swifuwo, basisa migero, hlayisa swakudya."
+    },
+    {
+      "string_id": "feed_tpl.heavy_rain_alert",
+      "language_code": "zu",
+      "text": "Ingozi yezikhukhula iphakeme: imvula engu-{rain_mm} mm ilindelwe nge-48h. Susa imfuyo, hlanza imisele, vikela ukudla."
+    },
+    {
+      "string_id": "feed_tpl.heavy_rain_alert",
+      "language_code": "st",
+      "text": "Kotsi ya merwallo e phahame: pula ya {rain_mm} mm e lebelletswe ka 48h. Tlosa diphoofolo, hloekisa mekero, sireletsa dijo."
+    },
+    {
+      "string_id": "feed_tpl.drought_watch_alert",
+      "language_code": "en",
+      "text": "Elevated drought stress: soil moisture at {soil_moisture}% (SPI {spi}). Mulch {crop} rows, prioritise early-morning irrigation, and monitor conditions."
+    },
+    {
+      "string_id": "feed_tpl.drought_watch_alert",
+      "language_code": "sw",
+      "text": "Hali ya ukame imeongezeka: unyevu wa udongo {soil_moisture}% (SPI {spi}). Weka matandazo kwenye {crop} na mwagilia asubuhi mapema."
+    },
+    {
+      "string_id": "feed_tpl.drought_watch_alert",
+      "language_code": "fr",
+      "text": "Stress hydrique élevé : humidité du sol à {soil_moisture}% (SPI {spi}). Paillez {crop} et irriguez tôt le matin."
+    },
+    {
+      "string_id": "feed_tpl.drought_watch_alert",
+      "language_code": "pt",
+      "text": "Stress de seca elevado: humidade do solo em {soil_moisture}% (SPI {spi}). Faça cobertura morta em {crop} e regue de manhã cedo."
+    },
+    {
+      "string_id": "feed_tpl.drought_watch_alert",
+      "language_code": "ts",
+      "text": "Khombo ra dyandza ri tlakukile: ndzhongo wa misava i {soil_moisture}% (SPI {spi}). Funengeta misava eka {crop} u cheleta mixo."
+    },
+    {
+      "string_id": "feed_tpl.drought_watch_alert",
+      "language_code": "zu",
+      "text": "Ingcindezi yesomiso iphakeme: umswakama wenhlabathi u-{soil_moisture}% (SPI {spi}). Mboza u-{crop} uchelele ekuseni."
+    },
+    {
+      "string_id": "feed_tpl.drought_watch_alert",
+      "language_code": "st",
+      "text": "Kotsi ya komello e phahame: mongobo wa mobu ke {soil_moisture}% (SPI {spi}). Kwahela {crop} o nosetse hoseng."
+    },
+    {
+      "string_id": "feed_tpl.soil_acidic_lime",
+      "language_code": "en",
+      "text": "Your soil pH is {ph} (acidic for {crop}). Agricultural lime application is recommended this month before top-dressing."
+    },
+    {
+      "string_id": "feed_tpl.soil_acidic_lime",
+      "language_code": "sw",
+      "text": "pH ya udongo wako ni {ph} (tindikali kwa {crop}). Chokaa ya kilimo inapendekezwa mwezi huu."
+    },
+    {
+      "string_id": "feed_tpl.soil_acidic_lime",
+      "language_code": "fr",
+      "text": "Le pH de votre sol est {ph} (acide pour {crop}). Un chaulage agricole est recommandé ce mois-ci."
+    },
+    {
+      "string_id": "feed_tpl.soil_acidic_lime",
+      "language_code": "pt",
+      "text": "O pH do solo é {ph} (ácido para {crop}). Recomenda-se aplicação de calcário agrícola este mês."
+    },
+    {
+      "string_id": "feed_tpl.soil_acidic_lime",
+      "language_code": "ts",
+      "text": "pH ya misava ya wena i {ph} (yi bava eka {crop}). Tirhisa kaliki ya vurimi n'hweti leyi."
+    },
+    {
+      "string_id": "feed_tpl.soil_acidic_lime",
+      "language_code": "zu",
+      "text": "I-pH yenhlabathi yakho ngu-{ph} (ine-asidi ku-{crop}). Kunconywa ukufaka umcako wezolimo kule nyanga."
+    },
+    {
+      "string_id": "feed_tpl.soil_acidic_lime",
+      "language_code": "st",
+      "text": "pH ya mobu wa hao ke {ph} (e na le asiti bakeng sa {crop}). Ho kgothaletswa kalaka ya temo kgweding ena."
+    },
+    {
+      "string_id": "feed_tpl.soil_balanced_advice",
+      "language_code": "en",
+      "text": "Soil pH ({ph}) is suitable for {crop}. Maintain organic mulch and follow split nitrogen feeding."
+    },
+    {
+      "string_id": "feed_tpl.soil_balanced_advice",
+      "language_code": "sw",
+      "text": "pH ya udongo ({ph}) inafaa kwa {crop}. Endelea kutumia matandazo na mbolea ya naitrojeni kwa awamu."
+    },
+    {
+      "string_id": "feed_tpl.soil_balanced_advice",
+      "language_code": "fr",
+      "text": "Le pH du sol ({ph}) convient à {crop}. Maintenez le paillage organique et l'apport fractionné d'azote."
+    },
+    {
+      "string_id": "feed_tpl.soil_balanced_advice",
+      "language_code": "pt",
+      "text": "O pH do solo ({ph}) é adequado para {crop}. Mantenha matéria orgânica e adubação fracionada."
+    },
+    {
+      "string_id": "feed_tpl.soil_balanced_advice",
+      "language_code": "ts",
+      "text": "pH ya misava ({ph}) yi kahle eka {crop}. Hlayisa manyoro ya ntumbuluko."
+    },
+    {
+      "string_id": "feed_tpl.soil_balanced_advice",
+      "language_code": "zu",
+      "text": "I-pH yenhlabathi ({ph}) ilungele u-{crop}. Gcina umquba wemvelo."
+    },
+    {
+      "string_id": "feed_tpl.soil_balanced_advice",
+      "language_code": "st",
+      "text": "pH ya mobu ({ph}) e loketse {crop}. Boloka manyolo a tlhaho."
+    },
+    {
+      "string_id": "feed_tpl.neighbour_outbreak",
+      "language_code": "en",
+      "text": "{count} farms near {village} reported {disease} on {crop} this week. Check your lower leaves and strengthen prevention."
+    },
+    {
+      "string_id": "feed_tpl.neighbour_outbreak",
+      "language_code": "sw",
+      "text": "Mashamba {count} karibu na {village} yameripoti {disease} kwenye {crop} wiki hii. Kagua majani ya chini na imarisha kinga."
+    },
+    {
+      "string_id": "feed_tpl.neighbour_outbreak",
+      "language_code": "fr",
+      "text": "{count} fermes près de {village} ont signalé {disease} sur {crop} cette semaine. Inspectez vos feuilles basses."
+    },
+    {
+      "string_id": "feed_tpl.neighbour_outbreak",
+      "language_code": "pt",
+      "text": "{count} machambas perto de {village} reportaram {disease} em {crop} esta semana. Verifique as folhas inferiores."
+    },
+    {
+      "string_id": "feed_tpl.neighbour_outbreak",
+      "language_code": "ts",
+      "text": "Mapurasi ya {count} ekusuhi na {village} ma vikile {disease} eka {crop} vhiki leri. Kambela matluka ya le hansi."
+    },
+    {
+      "string_id": "feed_tpl.neighbour_outbreak",
+      "language_code": "zu",
+      "text": "Amapulazi angu-{count} eduze kwase-{village} abike i-{disease} ku-{crop} kuleli viki. Hlola amaqabunga aphansi."
+    },
+    {
+      "string_id": "feed_tpl.neighbour_outbreak",
+      "language_code": "st",
+      "text": "Dipolasi tse {count} haufi le {village} di tlalehile {disease} ho {crop} bekeng ena. Hlahloba mahlaku a tlase."
+    },
+    {
+      "string_id": "feed_tpl.scout_weekly",
+      "language_code": "en",
+      "text": "Scout your {crop} plot ({area_ha} ha) this week: check under leaves for spots, curl, or pests after {rain_7d} mm recent rainfall."
+    },
+    {
+      "string_id": "feed_tpl.scout_weekly",
+      "language_code": "sw",
+      "text": "Kagua shamba lako la {crop} ({area_ha} ha) wiki hii: angalia chini ya majani baada ya mvua ya {rain_7d} mm."
+    },
+    {
+      "string_id": "feed_tpl.scout_weekly",
+      "language_code": "fr",
+      "text": "Inspectez votre parcelle de {crop} ({area_ha} ha) cette semaine après {rain_7d} mm de pluie récente."
+    },
+    {
+      "string_id": "feed_tpl.scout_weekly",
+      "language_code": "pt",
+      "text": "Inspecione a parcela de {crop} ({area_ha} ha) esta semana após {rain_7d} mm de chuva recente."
+    },
+    {
+      "string_id": "feed_tpl.scout_weekly",
+      "language_code": "ts",
+      "text": "Kambela nsimu ya {crop} ({area_ha} ha) vhiki leri endzhaku ka mpfula ya {rain_7d} mm."
+    },
+    {
+      "string_id": "feed_tpl.scout_weekly",
+      "language_code": "zu",
+      "text": "Hlola isiqephu sakho sika-{crop} ({area_ha} ha) kuleli viki ngemuva kwemvula engu-{rain_7d} mm."
+    },
+    {
+      "string_id": "feed_tpl.scout_weekly",
+      "language_code": "st",
+      "text": "Hlahloba tshimo ya hao ya {crop} ({area_ha} ha) bekeng ena kamora pula ya {rain_7d} mm."
+    },
+    {
+      "string_id": "conv.weekly_summary",
+      "language_code": "en",
+      "text": "This week on {farm_name}: {top_items}. Weather: {rain_48h} mm forecast in 48h, soil moisture {soil_moisture}%."
+    },
+    {
+      "string_id": "conv.weekly_summary",
+      "language_code": "sw",
+      "text": "Wiki hii katika {farm_name}: {top_items}. Hali ya hewa: mvua {rain_48h} mm ndani ya saa 48, unyevu {soil_moisture}%."
+    },
+    {
+      "string_id": "conv.weekly_summary",
+      "language_code": "fr",
+      "text": "Cette semaine à {farm_name} : {top_items}. Météo : {rain_48h} mm prévus en 48h, humidité du sol {soil_moisture}%."
+    },
+    {
+      "string_id": "conv.weekly_summary",
+      "language_code": "pt",
+      "text": "Esta semana em {farm_name}: {top_items}. Clima: {rain_48h} mm em 48h, humidade do solo {soil_moisture}%."
+    },
+    {
+      "string_id": "conv.weekly_summary",
+      "language_code": "ts",
+      "text": "Vhiki leri eka {farm_name}: {top_items}. Maxelo: mpfula ya {rain_48h} mm hi 48h, ndzhongo {soil_moisture}%."
+    },
+    {
+      "string_id": "conv.weekly_summary",
+      "language_code": "zu",
+      "text": "Kuleli viki e-{farm_name}: {top_items}. Isimo sezulu: imvula {rain_48h} mm nge-48h, umswakama {soil_moisture}%."
+    },
+    {
+      "string_id": "conv.weekly_summary",
+      "language_code": "st",
+      "text": "Bekeng ena ho {farm_name}: {top_items}. Leholimo: pula {rain_48h} mm ka 48h, mongobo {soil_moisture}%."
+    },
+    {
+      "string_id": "conv.ask_leaf_photo",
+      "language_code": "en",
+      "text": "To screen your crop leaves, please tap 'Scan Leaf' and take a clear daylight photo of one affected leaf. Remember: screening is not a laboratory diagnosis."
+    },
+    {
+      "string_id": "conv.ask_leaf_photo",
+      "language_code": "sw",
+      "text": "Ili kuchunguza majani, bonyeza 'Piga Picha Jani' na upige picha wazi mchana. Kumbuka: huu si uchunguzi wa maabara."
+    },
+    {
+      "string_id": "conv.ask_leaf_photo",
+      "language_code": "fr",
+      "text": "Pour dépister vos feuilles, appuyez sur 'Scanner Feuille' et prenez une photo claire à la lumière du jour."
+    },
+    {
+      "string_id": "conv.ask_leaf_photo",
+      "language_code": "pt",
+      "text": "Para rastrear as folhas, toque em 'Fotografar Folha' e tire uma foto nítida à luz do dia."
+    },
+    {
+      "string_id": "conv.ask_leaf_photo",
+      "language_code": "ts",
+      "text": "Ku kambela matluka, tshinelela 'Teka Xifaniso' u teka xifaniso lexi vonakaka kahle ninhlikanhi."
+    },
+    {
+      "string_id": "conv.ask_leaf_photo",
+      "language_code": "zu",
+      "text": "Ukuhlola amaqabunga, cindezela 'Skena Iqabunga' uthathe isithombe esicacile emini."
+    },
+    {
+      "string_id": "conv.ask_leaf_photo",
+      "language_code": "st",
+      "text": "Ho hlahloba mahlaku, tobetsa 'Nka Senepe' o nke senepe se hlakileng motsheare."
+    },
+    {
+      "string_id": "conv.hazard_summary",
+      "language_code": "en",
+      "text": "Risk summary for {farm_name}: Flood risk is {flood_level}, Drought risk is {drought_level}. Expected 48h rain: {rain_48h} mm. Protective actions: {actions}. (Supplementary farm-level risk info, not an official warning.)"
+    },
+    {
+      "string_id": "conv.hazard_summary",
+      "language_code": "sw",
+      "text": "Muhtasari wa hatari {farm_name}: Mafuriko {flood_level}, Ukame {drought_level}. Mvua saa 48: {rain_48h} mm. Hatua: {actions}."
+    },
+    {
+      "string_id": "conv.hazard_summary",
+      "language_code": "fr",
+      "text": "Résumé des risques {farm_name} : Inondation {flood_level}, Sécheresse {drought_level}. Pluie 48h : {rain_48h} mm. Actions : {actions}."
+    },
+    {
+      "string_id": "conv.hazard_summary",
+      "language_code": "pt",
+      "text": "Resumo de risco {farm_name}: Cheia {flood_level}, Seca {drought_level}. Chuva 48h: {rain_48h} mm. Ações: {actions}."
+    },
+    {
+      "string_id": "conv.hazard_summary",
+      "language_code": "ts",
+      "text": "Nkatsakanyo wa khombo eka {farm_name}: Ndhambi {flood_level}, Dyandza {drought_level}. Mpfula 48h: {rain_48h} mm. Swiendlo: {actions}."
+    },
+    {
+      "string_id": "conv.hazard_summary",
+      "language_code": "zu",
+      "text": "Isifinyezo sengozi e-{farm_name}: Izikhukhula {flood_level}, Isomiso {drought_level}. Imvula 48h: {rain_48h} mm. Izenzo: {actions}."
+    },
+    {
+      "string_id": "conv.hazard_summary",
+      "language_code": "st",
+      "text": "Kakaretso ya kotsi ho {farm_name}: Merwallo {flood_level}, Komello {drought_level}. Pula 48h: {rain_48h} mm. Diketso: {actions}."
+    },
+    {
+      "string_id": "conv.soil_summary",
+      "language_code": "en",
+      "text": "Latest soil pH is {ph}. Suitable crops for your area: {crops}. Note: soil pH and NPK require lab testing or manual entry, never a photo."
+    },
+    {
+      "string_id": "conv.soil_summary",
+      "language_code": "sw",
+      "text": "pH ya udongo ni {ph}. Mazao yanayofaa: {crops}. Kumbuka: pH na NPK hazijulikani kwa picha."
+    },
+    {
+      "string_id": "conv.soil_summary",
+      "language_code": "fr",
+      "text": "Dernier pH du sol : {ph}. Cultures adaptées : {crops}. Note : pH et NPK ne se mesurent pas par photo."
+    },
+    {
+      "string_id": "conv.soil_summary",
+      "language_code": "pt",
+      "text": "Último pH do solo: {ph}. Culturas adequadas: {crops}. Nota: pH e NPK não se determinam por foto."
+    },
+    {
+      "string_id": "conv.soil_summary",
+      "language_code": "ts",
+      "text": "pH ya misava i {ph}. Swimilani leswi faneleke: {crops}. Xiya: pH na NPK a swi kamberiwi hi xifaniso."
+    },
+    {
+      "string_id": "conv.soil_summary",
+      "language_code": "zu",
+      "text": "I-pH yenhlabathi ngu-{ph}. Izitshalo ezifanele: {crops}. Qaphela: i-pH ne-NPK akuthathwa ngesithombe."
+    },
+    {
+      "string_id": "conv.soil_summary",
+      "language_code": "st",
+      "text": "pH ya mobu ke {ph}. Dijalo tse loketseng: {crops}. Hlokomela: pH le NPK ha di lekanyetswe ka senepe."
+    },
+    {
+      "string_id": "conv.why_feed_item",
+      "language_code": "en",
+      "text": "Why this recommendation: {reason}. Based on {source} data captured {captured_at}."
+    },
+    {
+      "string_id": "conv.why_feed_item",
+      "language_code": "sw",
+      "text": "Kwa nini ushauri huu: {reason}. Kulingana na data ya {source} ({captured_at})."
+    },
+    {
+      "string_id": "conv.why_feed_item",
+      "language_code": "fr",
+      "text": "Pourquoi ce conseil : {reason}. Basé sur les données {source} ({captured_at})."
+    },
+    {
+      "string_id": "conv.why_feed_item",
+      "language_code": "pt",
+      "text": "Porquê este conselho: {reason}. Com base nos dados {source} ({captured_at})."
+    },
+    {
+      "string_id": "conv.why_feed_item",
+      "language_code": "ts",
+      "text": "Hikwalaho ka yini xitsundzuxo lexi: {reason}. Hi ku ya hi mahungu ya {source} ({captured_at})."
+    },
+    {
+      "string_id": "conv.why_feed_item",
+      "language_code": "zu",
+      "text": "Kungani lesi seluleko: {reason}. Ngokwedatha ye-{source} ({captured_at})."
+    },
+    {
+      "string_id": "conv.why_feed_item",
+      "language_code": "st",
+      "text": "Hobaneng keletso ena: {reason}. Ho latela dintlha tsa {source} ({captured_at})."
+    },
+    {
+      "string_id": "whatsapp.card_template",
+      "language_code": "en",
+      "text": "Swiluva: {headline}\n1) {step1}\n2) {step2}\nWeather: {weather_note}\n(Supplementary farm info)"
+    },
+    {
+      "string_id": "whatsapp.card_template",
+      "language_code": "sw",
+      "text": "Swiluva: {headline}\n1) {step1}\n2) {step2}\nHewa: {weather_note}\n(Taarifa za shamba)"
+    },
+    {
+      "string_id": "whatsapp.card_template",
+      "language_code": "fr",
+      "text": "Swiluva: {headline}\n1) {step1}\n2) {step2}\nMétéo: {weather_note}\n(Info ferme)"
+    },
+    {
+      "string_id": "whatsapp.card_template",
+      "language_code": "pt",
+      "text": "Swiluva: {headline}\n1) {step1}\n2) {step2}\nClima: {weather_note}\n(Info agrícola)"
+    },
+    {
+      "string_id": "whatsapp.card_template",
+      "language_code": "ts",
+      "text": "Swiluva: {headline}\n1) {step1}\n2) {step2}\nMaxelo: {weather_note}\n(Mahungu ya purasi)"
+    },
+    {
+      "string_id": "whatsapp.card_template",
+      "language_code": "zu",
+      "text": "Swiluva: {headline}\n1) {step1}\n2) {step2}\nIzulu: {weather_note}\n(Ulwazi lwepulazi)"
+    },
+    {
+      "string_id": "whatsapp.card_template",
+      "language_code": "st",
+      "text": "Swiluva: {headline}\n1) {step1}\n2) {step2}\nLeholimo: {weather_note}\n(Dintlha tsa polasi)"
+    },
+    {
+      "string_id": "ussd.menu",
+      "language_code": "en",
+      "text": "CON Swiluva Farm Assistant\n1. What to do this week\n2. Disease outbreak near me\n3. Flood or drought warning"
+    },
+    {
+      "string_id": "ussd.menu",
+      "language_code": "sw",
+      "text": "CON Msaidizi Swiluva\n1. Cha kufanya wiki hii\n2. Mlipuko wa magonjwa karibu\n3. Tahadhari mafuriko/ukame"
+    },
+    {
+      "string_id": "ussd.menu",
+      "language_code": "fr",
+      "text": "CON Assistant Swiluva\n1. Actions cette semaine\n2. Maladies près de moi\n3. Alerte inondation/sécheresse"
+    },
+    {
+      "string_id": "ussd.menu",
+      "language_code": "pt",
+      "text": "CON Assistente Swiluva\n1. Fazer esta semana\n2. Surto de doenças perto\n3. Aviso cheia/seca"
+    },
+    {
+      "string_id": "ussd.menu",
+      "language_code": "ts",
+      "text": "CON Swiluva Purasi\n1. Swiendlo swa vhiki\n2. Mavabyi ekusuhi\n3. Khombo ra ndhambi/dyandza"
+    },
+    {
+      "string_id": "ussd.menu",
+      "language_code": "zu",
+      "text": "CON Umsizi Swiluva\n1. Okokwenza kuleli viki\n2. Izifo eduze kwami\n3. Isexwayiso izikhukhula/isomiso"
+    },
+    {
+      "string_id": "ussd.menu",
+      "language_code": "st",
+      "text": "CON Mothusi Swiluva\n1. Diketso tsa beke ena\n2. Mafu haufi le nna\n3. Temoso merwallo/komello"
+    },
+    {
+      "string_id": "ussd.weekly_action",
+      "language_code": "en",
+      "text": "END Swiluva: {summary}"
+    },
+    {
+      "string_id": "ussd.weekly_action",
+      "language_code": "sw",
+      "text": "END Swiluva: {summary}"
+    },
+    {
+      "string_id": "ussd.weekly_action",
+      "language_code": "fr",
+      "text": "END Swiluva: {summary}"
+    },
+    {
+      "string_id": "ussd.weekly_action",
+      "language_code": "pt",
+      "text": "END Swiluva: {summary}"
+    },
+    {
+      "string_id": "ussd.weekly_action",
+      "language_code": "ts",
+      "text": "END Swiluva: {summary}"
+    },
+    {
+      "string_id": "ussd.weekly_action",
+      "language_code": "zu",
+      "text": "END Swiluva: {summary}"
+    },
+    {
+      "string_id": "ussd.weekly_action",
+      "language_code": "st",
+      "text": "END Swiluva: {summary}"
+    },
+    {
+      "string_id": "ussd.no_outbreak",
+      "language_code": "en",
+      "text": "END Swiluva: No disease outbreak reported within 5km this week. Keep scouting lower leaves."
+    },
+    {
+      "string_id": "ussd.no_outbreak",
+      "language_code": "sw",
+      "text": "END Swiluva: Hakuna mlipuko wa ugonjwa ndani ya km 5 wiki hii. Endelea kukagua majani."
+    },
+    {
+      "string_id": "ussd.no_outbreak",
+      "language_code": "fr",
+      "text": "END Swiluva: Aucune épidémie signalée à moins de 5 km cette semaine."
+    },
+    {
+      "string_id": "ussd.no_outbreak",
+      "language_code": "pt",
+      "text": "END Swiluva: Nenhum surto reportado num raio de 5 km esta semana."
+    },
+    {
+      "string_id": "ussd.no_outbreak",
+      "language_code": "ts",
+      "text": "END Swiluva: Ku hava ntungu lowu vikiweke eka 5km vhiki leri."
+    },
+    {
+      "string_id": "ussd.no_outbreak",
+      "language_code": "zu",
+      "text": "END Swiluva: Akukho kuqubuka kwezifo okubikiwe ku-5km kuleli viki."
+    },
+    {
+      "string_id": "ussd.no_outbreak",
+      "language_code": "st",
+      "text": "END Swiluva: Ha ho qhoma ya mafu e tlalehilweng haufi le 5km bekeng ena."
+    },
+    {
+      "string_id": "ussd.outbreak_found",
+      "language_code": "en",
+      "text": "END Swiluva Alert: {count} farms near {village} reported {disease} on {crop}. Check leaves now."
+    },
+    {
+      "string_id": "ussd.outbreak_found",
+      "language_code": "sw",
+      "text": "END Swiluva Tahadhari: Mashamba {count} karibu na {village} yameripoti {disease} ({crop})."
+    },
+    {
+      "string_id": "ussd.outbreak_found",
+      "language_code": "fr",
+      "text": "END Swiluva Alerte: {count} fermes près de {village} ont signalé {disease} ({crop})."
+    },
+    {
+      "string_id": "ussd.outbreak_found",
+      "language_code": "pt",
+      "text": "END Swiluva Alerta: {count} machambas perto de {village} reportaram {disease} ({crop})."
+    },
+    {
+      "string_id": "ussd.outbreak_found",
+      "language_code": "ts",
+      "text": "END Swiluva: Mapurasi {count} e{village} ma vikile {disease} eka {crop}. Kambela matluka."
+    },
+    {
+      "string_id": "ussd.outbreak_found",
+      "language_code": "zu",
+      "text": "END Swiluva: Amapulazi {count} e-{village} abike i-{disease} ku-{crop}. Hlola amaqabunga."
+    },
+    {
+      "string_id": "ussd.outbreak_found",
+      "language_code": "st",
+      "text": "END Swiluva: Dipolasi {count} {village} di tlalehile {disease} ho {crop}. Hlahloba mahlaku."
+    },
+    {
+      "string_id": "ussd.hazard_status",
+      "language_code": "en",
+      "text": "END Swiluva Risk ({farm}): Flood {flood}, Drought {drought}. 48h rain {rain}mm. Info only."
+    },
+    {
+      "string_id": "ussd.hazard_status",
+      "language_code": "sw",
+      "text": "END Swiluva ({farm}): Mafuriko {flood}, Ukame {drought}. Mvua 48h: {rain}mm."
+    },
+    {
+      "string_id": "ussd.hazard_status",
+      "language_code": "fr",
+      "text": "END Swiluva ({farm}): Inondation {flood}, Sécheresse {drought}. Pluie 48h: {rain}mm."
+    },
+    {
+      "string_id": "ussd.hazard_status",
+      "language_code": "pt",
+      "text": "END Swiluva ({farm}): Cheia {flood}, Seca {drought}. Chuva 48h: {rain}mm."
+    },
+    {
+      "string_id": "ussd.hazard_status",
+      "language_code": "ts",
+      "text": "END Swiluva ({farm}): Ndhambi {flood}, Dyandza {drought}. Mpfula 48h: {rain}mm."
+    },
+    {
+      "string_id": "ussd.hazard_status",
+      "language_code": "zu",
+      "text": "END Swiluva ({farm}): Izikhukhula {flood}, Isomiso {drought}. Imvula 48h: {rain}mm."
+    },
+    {
+      "string_id": "ussd.hazard_status",
+      "language_code": "st",
+      "text": "END Swiluva ({farm}): Merwallo {flood}, Komello {drought}. Pula 48h: {rain}mm."
+    },
+    {
+      "string_id": "admin.title",
+      "language_code": "en",
+      "text": "Swiluva Operations Dashboard"
+    },
+    {
+      "string_id": "admin.title",
+      "language_code": "sw",
+      "text": "Dashibodi ya Uendeshaji ya Swiluva"
+    },
+    {
+      "string_id": "admin.title",
+      "language_code": "fr",
+      "text": "Tableau de Bord Opérationnel Swiluva"
+    },
+    {
+      "string_id": "admin.title",
+      "language_code": "pt",
+      "text": "Painel Operacional Swiluva"
+    },
+    {
+      "string_id": "admin.title",
+      "language_code": "ts",
+      "text": "Xikombo xa Matirhelo ya Swiluva"
+    },
+    {
+      "string_id": "admin.title",
+      "language_code": "zu",
+      "text": "Ideshibhodi Yokusebenza yeSwiluva"
+    },
+    {
+      "string_id": "admin.title",
+      "language_code": "st",
+      "text": "Deshboto ya Tshebetso ya Swiluva"
+    },
+    {
+      "string_id": "admin.filter_country",
+      "language_code": "en",
+      "text": "Country"
+    },
+    {
+      "string_id": "admin.filter_country",
+      "language_code": "sw",
+      "text": "Nchi"
+    },
+    {
+      "string_id": "admin.filter_country",
+      "language_code": "fr",
+      "text": "Pays"
+    },
+    {
+      "string_id": "admin.filter_country",
+      "language_code": "pt",
+      "text": "País"
+    },
+    {
+      "string_id": "admin.filter_country",
+      "language_code": "ts",
+      "text": "Tiko"
+    },
+    {
+      "string_id": "admin.filter_country",
+      "language_code": "zu",
+      "text": "Izwe"
+    },
+    {
+      "string_id": "admin.filter_country",
+      "language_code": "st",
+      "text": "Naha"
+    },
+    {
+      "string_id": "admin.filter_region",
+      "language_code": "en",
+      "text": "Region"
+    },
+    {
+      "string_id": "admin.filter_region",
+      "language_code": "sw",
+      "text": "Mkoa"
+    },
+    {
+      "string_id": "admin.filter_region",
+      "language_code": "fr",
+      "text": "Région"
+    },
+    {
+      "string_id": "admin.filter_region",
+      "language_code": "pt",
+      "text": "Região"
+    },
+    {
+      "string_id": "admin.filter_region",
+      "language_code": "ts",
+      "text": "Xifundzha"
+    },
+    {
+      "string_id": "admin.filter_region",
+      "language_code": "zu",
+      "text": "Isifunda"
+    },
+    {
+      "string_id": "admin.filter_region",
+      "language_code": "st",
+      "text": "Lebatooa"
+    },
+    {
+      "string_id": "admin.export_csv",
+      "language_code": "en",
+      "text": "Export CSV"
+    },
+    {
+      "string_id": "admin.export_csv",
+      "language_code": "sw",
+      "text": "Hamisha CSV"
+    },
+    {
+      "string_id": "admin.export_csv",
+      "language_code": "fr",
+      "text": "Exporter CSV"
+    },
+    {
+      "string_id": "admin.export_csv",
+      "language_code": "pt",
+      "text": "Exportar CSV"
+    },
+    {
+      "string_id": "admin.export_csv",
+      "language_code": "ts",
+      "text": "Humesa CSV"
+    },
+    {
+      "string_id": "admin.export_csv",
+      "language_code": "zu",
+      "text": "Khipha i-CSV"
+    },
+    {
+      "string_id": "admin.export_csv",
+      "language_code": "st",
+      "text": "Ntsha CSV"
+    },
+    {
+      "string_id": "admin.section_farms",
+      "language_code": "en",
+      "text": "Pilot Farms & Hazard Map"
+    },
+    {
+      "string_id": "admin.section_farms",
+      "language_code": "sw",
+      "text": "Mashamba na Ramani ya Hatari"
+    },
+    {
+      "string_id": "admin.section_farms",
+      "language_code": "fr",
+      "text": "Fermes Pilotes et Carte des Risques"
+    },
+    {
+      "string_id": "admin.section_farms",
+      "language_code": "pt",
+      "text": "Machambas Piloto e Mapa de Risco"
+    },
+    {
+      "string_id": "admin.section_farms",
+      "language_code": "ts",
+      "text": "Mapurasi ni Mepe wa Khombo"
+    },
+    {
+      "string_id": "admin.section_farms",
+      "language_code": "zu",
+      "text": "Amapulazi Nemephu Yengozi"
+    },
+    {
+      "string_id": "admin.section_farms",
+      "language_code": "st",
+      "text": "Dipolasi le Mmapa wa Kotsi"
+    },
+    {
+      "string_id": "admin.section_scans",
+      "language_code": "en",
+      "text": "Leaf Scans for Expert Review"
+    },
+    {
+      "string_id": "admin.section_scans",
+      "language_code": "sw",
+      "text": "Picha za Majani za Kukaguliwa"
+    },
+    {
+      "string_id": "admin.section_scans",
+      "language_code": "fr",
+      "text": "Scans de Feuilles à Réviser"
+    },
+    {
+      "string_id": "admin.section_scans",
+      "language_code": "pt",
+      "text": "Rastreios de Folhas para Revisão"
+    },
+    {
+      "string_id": "admin.section_scans",
+      "language_code": "ts",
+      "text": "Swifaniso swa Matluka swo Kambela"
+    },
+    {
+      "string_id": "admin.section_scans",
+      "language_code": "zu",
+      "text": "Izithombe Zamaqabunga Zokubuyekezwa"
+    },
+    {
+      "string_id": "admin.section_scans",
+      "language_code": "st",
+      "text": "Dinepe tsa Mahlaku tsa Tlhahlobo"
+    },
+    {
+      "string_id": "admin.section_feed",
+      "language_code": "en",
+      "text": "Active Unified Feed Items"
+    },
+    {
+      "string_id": "admin.section_feed",
+      "language_code": "sw",
+      "text": "Vipengele vya Mlisho"
+    },
+    {
+      "string_id": "admin.section_feed",
+      "language_code": "fr",
+      "text": "Éléments du Fil Unifié"
+    },
+    {
+      "string_id": "admin.section_feed",
+      "language_code": "pt",
+      "text": "Itens do Feed Unificado"
+    },
+    {
+      "string_id": "admin.section_feed",
+      "language_code": "ts",
+      "text": "Swiyenge swa Fidi"
+    },
+    {
+      "string_id": "admin.section_feed",
+      "language_code": "zu",
+      "text": "Izinto Zokuphakelayo"
+    },
+    {
+      "string_id": "admin.section_feed",
+      "language_code": "st",
+      "text": "Dintlha tsa Fidi"
+    },
+    {
+      "string_id": "admin.section_thresholds",
+      "language_code": "en",
+      "text": "Hazard Thresholds"
+    },
+    {
+      "string_id": "admin.section_thresholds",
+      "language_code": "sw",
+      "text": "Viwango vya Hatari"
+    },
+    {
+      "string_id": "admin.section_thresholds",
+      "language_code": "fr",
+      "text": "Seuils de Risque"
+    },
+    {
+      "string_id": "admin.section_thresholds",
+      "language_code": "pt",
+      "text": "Limiares de Risco"
+    },
+    {
+      "string_id": "admin.section_thresholds",
+      "language_code": "ts",
+      "text": "Swipimo swa Khombo"
+    },
+    {
+      "string_id": "admin.section_thresholds",
+      "language_code": "zu",
+      "text": "Izilinganiso Zengozi"
+    },
+    {
+      "string_id": "admin.section_thresholds",
+      "language_code": "st",
+      "text": "Meeli ya Kotsi"
+    },
+    {
+      "string_id": "admin.section_conversations",
+      "language_code": "en",
+      "text": "Anonymized Conversation Logs"
+    },
+    {
+      "string_id": "admin.section_conversations",
+      "language_code": "sw",
+      "text": "Kumbukumbu za Mazungumzo"
+    },
+    {
+      "string_id": "admin.section_conversations",
+      "language_code": "fr",
+      "text": "Journaux de Conversation Anonymisés"
+    },
+    {
+      "string_id": "admin.section_conversations",
+      "language_code": "pt",
+      "text": "Registos de Conversa Anonimizados"
+    },
+    {
+      "string_id": "admin.section_conversations",
+      "language_code": "ts",
+      "text": "Rhekhodo ya Mabulo"
+    },
+    {
+      "string_id": "admin.section_conversations",
+      "language_code": "zu",
+      "text": "Amalogi Ezingxoxo"
+    },
+    {
+      "string_id": "admin.section_conversations",
+      "language_code": "st",
+      "text": "Direkoto tsa Dipuisano"
+    },
+    {
+      "string_id": "admin.section_alerts",
+      "language_code": "en",
+      "text": "Alert & Outbreak History"
+    },
+    {
+      "string_id": "admin.section_alerts",
+      "language_code": "sw",
+      "text": "Historia ya Tahadhari"
+    },
+    {
+      "string_id": "admin.section_alerts",
+      "language_code": "fr",
+      "text": "Historique des Alertes"
+    },
+    {
+      "string_id": "admin.section_alerts",
+      "language_code": "pt",
+      "text": "Histórico de Alertas"
+    },
+    {
+      "string_id": "admin.section_alerts",
+      "language_code": "ts",
+      "text": "Matimu ya Switsundzuxo"
+    },
+    {
+      "string_id": "admin.section_alerts",
+      "language_code": "zu",
+      "text": "Umlando Wezexwayiso"
+    },
+    {
+      "string_id": "admin.section_alerts",
+      "language_code": "st",
+      "text": "Nalane ya Ditemoso"
+    }
+  ],
+  "recommendation_templates": [
+    {
+      "template_id": "tomato.early_blight_prevent",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_prevent",
+      "language_code": "en",
+      "text": "Remove lower yellowing tomato leaves and apply protective copper or mancozeb fungicide before rain. Confirm with an extension officer.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_prevent",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_prevent",
+      "language_code": "sw",
+      "text": "Ondoa majani ya chini ya nyanya yanayogeuka manjano na pulizia dawa ya ukungu kabla ya mvua. Thibitisha na afisa ugani.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_prevent",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_prevent",
+      "language_code": "fr",
+      "text": "Retirez les feuilles basses jaunies des tomates et appliquez un fongicide préventif avant la pluie. Confirmez avec un vulgarisateur.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_prevent",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_prevent",
+      "language_code": "pt",
+      "text": "Remova folhas inferiores amareladas do tomateiro e aplique fungicida preventivo antes da chuva. Confirme com um extensionista.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_prevent",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_prevent",
+      "language_code": "ts",
+      "text": "Susa matluka ya le hansi ya matamatisi lama nga ni xitshopana u chela murhi wo sirhelela mpfula yi nga si na. Tiyisisa ni mutirhi wa vurimi.",
+      "audio_url": "/static/audio/ts/tomato_early_blight_prevent.mp3"
+    },
+    {
+      "template_id": "tomato.early_blight_prevent",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_prevent",
+      "language_code": "zu",
+      "text": "Susa amaqabunga aphansi aphuzi katamatisi ufafaze umuthi wesikhunta ngaphambi kwemvula. Qinisekisa nomeluleki.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_prevent",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_prevent",
+      "language_code": "st",
+      "text": "Tlosa mahlaku a tlase a mosehla a tamati mme o fafatse sebolaya-fungus pele ho pula. Netefatsa le mohlanka wa temo.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_sanitation",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_sanitation",
+      "language_code": "en",
+      "text": "Collect and destroy fallen spotted tomato leaves outside the field to reduce early blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_sanitation",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_sanitation",
+      "language_code": "sw",
+      "text": "[TODO:SW] Collect and destroy fallen spotted tomato leaves outside the field to reduce early blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_sanitation",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_sanitation",
+      "language_code": "fr",
+      "text": "[TODO:FR] Collect and destroy fallen spotted tomato leaves outside the field to reduce early blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_sanitation",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_sanitation",
+      "language_code": "pt",
+      "text": "[TODO:PT] Collect and destroy fallen spotted tomato leaves outside the field to reduce early blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_sanitation",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_sanitation",
+      "language_code": "ts",
+      "text": "[TODO:TS] Collect and destroy fallen spotted tomato leaves outside the field to reduce early blight spores.",
+      "audio_url": "/static/audio/ts/tomato_early_blight_sanitation.mp3"
+    },
+    {
+      "template_id": "tomato.early_blight_sanitation",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_sanitation",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Collect and destroy fallen spotted tomato leaves outside the field to reduce early blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.early_blight_sanitation",
+      "crop_type": "tomato",
+      "recommendation_type": "early_blight_sanitation",
+      "language_code": "st",
+      "text": "[TODO:ST] Collect and destroy fallen spotted tomato leaves outside the field to reduce early blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_whitefly",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_whitefly",
+      "language_code": "en",
+      "text": "Inspect under tomato leaves for whiteflies; use yellow sticky traps and remove severely curled plants early.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_whitefly",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_whitefly",
+      "language_code": "sw",
+      "text": "Kagua chini ya majani ya nyanya kuona nzi weupe; tumia mitego ya manjano na ondoa mimea iliyokunjamana mapema.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_whitefly",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_whitefly",
+      "language_code": "fr",
+      "text": "Inspectez le dessous des feuilles de tomate pour les aleurodes ; utilisez des pièges jaunes et retirez les plants très enroulés.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_whitefly",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_whitefly",
+      "language_code": "pt",
+      "text": "Inspecione o verso das folhas de tomateiro para mosca-branca; use armadilhas amarelas e remova plantas muito enroladas.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_whitefly",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_whitefly",
+      "language_code": "ts",
+      "text": "Kambela ehansi ka matluka ya matamatisi ku vona tinhongana to basa; tirhisa swihuhuri swa xitshopana.",
+      "audio_url": "/static/audio/ts/tomato_leaf_curl_whitefly.mp3"
+    },
+    {
+      "template_id": "tomato.leaf_curl_whitefly",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_whitefly",
+      "language_code": "zu",
+      "text": "Hlola ngaphansi kwamaqabunga katamatisi izimpukane ezimhlophe; sebenzisa izicupho eziphuzi.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_whitefly",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_whitefly",
+      "language_code": "st",
+      "text": "Hlahloba tlase ha mahlaku a tamati bakeng sa dintshintshi tse tshweu; sebedisa maraba a mosehla.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_resistant",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_resistant",
+      "language_code": "en",
+      "text": "For next planting, select TYLCV-tolerant tomato seedlings from a certified nursery.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_resistant",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_resistant",
+      "language_code": "sw",
+      "text": "[TODO:SW] For next planting, select TYLCV-tolerant tomato seedlings from a certified nursery.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_resistant",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_resistant",
+      "language_code": "fr",
+      "text": "[TODO:FR] For next planting, select TYLCV-tolerant tomato seedlings from a certified nursery.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_resistant",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_resistant",
+      "language_code": "pt",
+      "text": "[TODO:PT] For next planting, select TYLCV-tolerant tomato seedlings from a certified nursery.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_resistant",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_resistant",
+      "language_code": "ts",
+      "text": "[TODO:TS] For next planting, select TYLCV-tolerant tomato seedlings from a certified nursery.",
+      "audio_url": "/static/audio/ts/tomato_leaf_curl_resistant.mp3"
+    },
+    {
+      "template_id": "tomato.leaf_curl_resistant",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_resistant",
+      "language_code": "zu",
+      "text": "[TODO:ZU] For next planting, select TYLCV-tolerant tomato seedlings from a certified nursery.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.leaf_curl_resistant",
+      "crop_type": "tomato",
+      "recommendation_type": "leaf_curl_resistant",
+      "language_code": "st",
+      "text": "[TODO:ST] For next planting, select TYLCV-tolerant tomato seedlings from a certified nursery.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.mulch_moisture",
+      "crop_type": "tomato",
+      "recommendation_type": "mulch_moisture",
+      "language_code": "en",
+      "text": "Apply dry grass or straw mulch around tomato stems to prevent soil splash and conserve moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.mulch_moisture",
+      "crop_type": "tomato",
+      "recommendation_type": "mulch_moisture",
+      "language_code": "sw",
+      "text": "[TODO:SW] Apply dry grass or straw mulch around tomato stems to prevent soil splash and conserve moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.mulch_moisture",
+      "crop_type": "tomato",
+      "recommendation_type": "mulch_moisture",
+      "language_code": "fr",
+      "text": "[TODO:FR] Apply dry grass or straw mulch around tomato stems to prevent soil splash and conserve moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.mulch_moisture",
+      "crop_type": "tomato",
+      "recommendation_type": "mulch_moisture",
+      "language_code": "pt",
+      "text": "[TODO:PT] Apply dry grass or straw mulch around tomato stems to prevent soil splash and conserve moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.mulch_moisture",
+      "crop_type": "tomato",
+      "recommendation_type": "mulch_moisture",
+      "language_code": "ts",
+      "text": "[TODO:TS] Apply dry grass or straw mulch around tomato stems to prevent soil splash and conserve moisture.",
+      "audio_url": "/static/audio/ts/tomato_mulch_moisture.mp3"
+    },
+    {
+      "template_id": "tomato.mulch_moisture",
+      "crop_type": "tomato",
+      "recommendation_type": "mulch_moisture",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Apply dry grass or straw mulch around tomato stems to prevent soil splash and conserve moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.mulch_moisture",
+      "crop_type": "tomato",
+      "recommendation_type": "mulch_moisture",
+      "language_code": "st",
+      "text": "[TODO:ST] Apply dry grass or straw mulch around tomato stems to prevent soil splash and conserve moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.staking_pruning",
+      "crop_type": "tomato",
+      "recommendation_type": "staking_pruning",
+      "language_code": "en",
+      "text": "Stake tomato plants and prune lower suckers to improve airflow and dry leaves faster after dew.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.staking_pruning",
+      "crop_type": "tomato",
+      "recommendation_type": "staking_pruning",
+      "language_code": "sw",
+      "text": "[TODO:SW] Stake tomato plants and prune lower suckers to improve airflow and dry leaves faster after dew.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.staking_pruning",
+      "crop_type": "tomato",
+      "recommendation_type": "staking_pruning",
+      "language_code": "fr",
+      "text": "[TODO:FR] Stake tomato plants and prune lower suckers to improve airflow and dry leaves faster after dew.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.staking_pruning",
+      "crop_type": "tomato",
+      "recommendation_type": "staking_pruning",
+      "language_code": "pt",
+      "text": "[TODO:PT] Stake tomato plants and prune lower suckers to improve airflow and dry leaves faster after dew.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.staking_pruning",
+      "crop_type": "tomato",
+      "recommendation_type": "staking_pruning",
+      "language_code": "ts",
+      "text": "[TODO:TS] Stake tomato plants and prune lower suckers to improve airflow and dry leaves faster after dew.",
+      "audio_url": "/static/audio/ts/tomato_staking_pruning.mp3"
+    },
+    {
+      "template_id": "tomato.staking_pruning",
+      "crop_type": "tomato",
+      "recommendation_type": "staking_pruning",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Stake tomato plants and prune lower suckers to improve airflow and dry leaves faster after dew.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.staking_pruning",
+      "crop_type": "tomato",
+      "recommendation_type": "staking_pruning",
+      "language_code": "st",
+      "text": "[TODO:ST] Stake tomato plants and prune lower suckers to improve airflow and dry leaves faster after dew.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drip_base_watering",
+      "crop_type": "tomato",
+      "recommendation_type": "drip_base_watering",
+      "language_code": "en",
+      "text": "Water tomatoes at the soil base in early morning; avoid wetting foliage to slow fungal spread.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drip_base_watering",
+      "crop_type": "tomato",
+      "recommendation_type": "drip_base_watering",
+      "language_code": "sw",
+      "text": "[TODO:SW] Water tomatoes at the soil base in early morning; avoid wetting foliage to slow fungal spread.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drip_base_watering",
+      "crop_type": "tomato",
+      "recommendation_type": "drip_base_watering",
+      "language_code": "fr",
+      "text": "[TODO:FR] Water tomatoes at the soil base in early morning; avoid wetting foliage to slow fungal spread.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drip_base_watering",
+      "crop_type": "tomato",
+      "recommendation_type": "drip_base_watering",
+      "language_code": "pt",
+      "text": "[TODO:PT] Water tomatoes at the soil base in early morning; avoid wetting foliage to slow fungal spread.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drip_base_watering",
+      "crop_type": "tomato",
+      "recommendation_type": "drip_base_watering",
+      "language_code": "ts",
+      "text": "[TODO:TS] Water tomatoes at the soil base in early morning; avoid wetting foliage to slow fungal spread.",
+      "audio_url": "/static/audio/ts/tomato_drip_base_watering.mp3"
+    },
+    {
+      "template_id": "tomato.drip_base_watering",
+      "crop_type": "tomato",
+      "recommendation_type": "drip_base_watering",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Water tomatoes at the soil base in early morning; avoid wetting foliage to slow fungal spread.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drip_base_watering",
+      "crop_type": "tomato",
+      "recommendation_type": "drip_base_watering",
+      "language_code": "st",
+      "text": "[TODO:ST] Water tomatoes at the soil base in early morning; avoid wetting foliage to slow fungal spread.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.soil_ph_lime",
+      "crop_type": "tomato",
+      "recommendation_type": "soil_ph_lime",
+      "language_code": "en",
+      "text": "Tomatoes prefer pH 5.8–6.8; apply agricultural lime if your soil test shows pH below 5.5.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.soil_ph_lime",
+      "crop_type": "tomato",
+      "recommendation_type": "soil_ph_lime",
+      "language_code": "sw",
+      "text": "[TODO:SW] Tomatoes prefer pH 5.8–6.8; apply agricultural lime if your soil test shows pH below 5.5.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.soil_ph_lime",
+      "crop_type": "tomato",
+      "recommendation_type": "soil_ph_lime",
+      "language_code": "fr",
+      "text": "[TODO:FR] Tomatoes prefer pH 5.8–6.8; apply agricultural lime if your soil test shows pH below 5.5.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.soil_ph_lime",
+      "crop_type": "tomato",
+      "recommendation_type": "soil_ph_lime",
+      "language_code": "pt",
+      "text": "[TODO:PT] Tomatoes prefer pH 5.8–6.8; apply agricultural lime if your soil test shows pH below 5.5.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.soil_ph_lime",
+      "crop_type": "tomato",
+      "recommendation_type": "soil_ph_lime",
+      "language_code": "ts",
+      "text": "[TODO:TS] Tomatoes prefer pH 5.8–6.8; apply agricultural lime if your soil test shows pH below 5.5.",
+      "audio_url": "/static/audio/ts/tomato_soil_ph_lime.mp3"
+    },
+    {
+      "template_id": "tomato.soil_ph_lime",
+      "crop_type": "tomato",
+      "recommendation_type": "soil_ph_lime",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Tomatoes prefer pH 5.8–6.8; apply agricultural lime if your soil test shows pH below 5.5.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.soil_ph_lime",
+      "crop_type": "tomato",
+      "recommendation_type": "soil_ph_lime",
+      "language_code": "st",
+      "text": "[TODO:ST] Tomatoes prefer pH 5.8–6.8; apply agricultural lime if your soil test shows pH below 5.5.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.calcium_blossom_rot",
+      "crop_type": "tomato",
+      "recommendation_type": "calcium_blossom_rot",
+      "language_code": "en",
+      "text": "Keep soil moisture steady and check calcium levels to prevent blossom-end rot on developing fruit.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.calcium_blossom_rot",
+      "crop_type": "tomato",
+      "recommendation_type": "calcium_blossom_rot",
+      "language_code": "sw",
+      "text": "[TODO:SW] Keep soil moisture steady and check calcium levels to prevent blossom-end rot on developing fruit.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.calcium_blossom_rot",
+      "crop_type": "tomato",
+      "recommendation_type": "calcium_blossom_rot",
+      "language_code": "fr",
+      "text": "[TODO:FR] Keep soil moisture steady and check calcium levels to prevent blossom-end rot on developing fruit.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.calcium_blossom_rot",
+      "crop_type": "tomato",
+      "recommendation_type": "calcium_blossom_rot",
+      "language_code": "pt",
+      "text": "[TODO:PT] Keep soil moisture steady and check calcium levels to prevent blossom-end rot on developing fruit.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.calcium_blossom_rot",
+      "crop_type": "tomato",
+      "recommendation_type": "calcium_blossom_rot",
+      "language_code": "ts",
+      "text": "[TODO:TS] Keep soil moisture steady and check calcium levels to prevent blossom-end rot on developing fruit.",
+      "audio_url": "/static/audio/ts/tomato_calcium_blossom_rot.mp3"
+    },
+    {
+      "template_id": "tomato.calcium_blossom_rot",
+      "crop_type": "tomato",
+      "recommendation_type": "calcium_blossom_rot",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Keep soil moisture steady and check calcium levels to prevent blossom-end rot on developing fruit.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.calcium_blossom_rot",
+      "crop_type": "tomato",
+      "recommendation_type": "calcium_blossom_rot",
+      "language_code": "st",
+      "text": "[TODO:ST] Keep soil moisture steady and check calcium levels to prevent blossom-end rot on developing fruit.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.nitrogen_split",
+      "crop_type": "tomato",
+      "recommendation_type": "nitrogen_split",
+      "language_code": "en",
+      "text": "Apply nitrogen top-dressing in two split doses rather than one heavy application.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.nitrogen_split",
+      "crop_type": "tomato",
+      "recommendation_type": "nitrogen_split",
+      "language_code": "sw",
+      "text": "[TODO:SW] Apply nitrogen top-dressing in two split doses rather than one heavy application.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.nitrogen_split",
+      "crop_type": "tomato",
+      "recommendation_type": "nitrogen_split",
+      "language_code": "fr",
+      "text": "[TODO:FR] Apply nitrogen top-dressing in two split doses rather than one heavy application.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.nitrogen_split",
+      "crop_type": "tomato",
+      "recommendation_type": "nitrogen_split",
+      "language_code": "pt",
+      "text": "[TODO:PT] Apply nitrogen top-dressing in two split doses rather than one heavy application.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.nitrogen_split",
+      "crop_type": "tomato",
+      "recommendation_type": "nitrogen_split",
+      "language_code": "ts",
+      "text": "[TODO:TS] Apply nitrogen top-dressing in two split doses rather than one heavy application.",
+      "audio_url": "/static/audio/ts/tomato_nitrogen_split.mp3"
+    },
+    {
+      "template_id": "tomato.nitrogen_split",
+      "crop_type": "tomato",
+      "recommendation_type": "nitrogen_split",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Apply nitrogen top-dressing in two split doses rather than one heavy application.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.nitrogen_split",
+      "crop_type": "tomato",
+      "recommendation_type": "nitrogen_split",
+      "language_code": "st",
+      "text": "[TODO:ST] Apply nitrogen top-dressing in two split doses rather than one heavy application.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drainage_ridges",
+      "crop_type": "tomato",
+      "recommendation_type": "drainage_ridges",
+      "language_code": "en",
+      "text": "Clear furrows between tomato beds before heavy rain to prevent root rot and waterlogging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drainage_ridges",
+      "crop_type": "tomato",
+      "recommendation_type": "drainage_ridges",
+      "language_code": "sw",
+      "text": "[TODO:SW] Clear furrows between tomato beds before heavy rain to prevent root rot and waterlogging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drainage_ridges",
+      "crop_type": "tomato",
+      "recommendation_type": "drainage_ridges",
+      "language_code": "fr",
+      "text": "[TODO:FR] Clear furrows between tomato beds before heavy rain to prevent root rot and waterlogging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drainage_ridges",
+      "crop_type": "tomato",
+      "recommendation_type": "drainage_ridges",
+      "language_code": "pt",
+      "text": "[TODO:PT] Clear furrows between tomato beds before heavy rain to prevent root rot and waterlogging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drainage_ridges",
+      "crop_type": "tomato",
+      "recommendation_type": "drainage_ridges",
+      "language_code": "ts",
+      "text": "[TODO:TS] Clear furrows between tomato beds before heavy rain to prevent root rot and waterlogging.",
+      "audio_url": "/static/audio/ts/tomato_drainage_ridges.mp3"
+    },
+    {
+      "template_id": "tomato.drainage_ridges",
+      "crop_type": "tomato",
+      "recommendation_type": "drainage_ridges",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Clear furrows between tomato beds before heavy rain to prevent root rot and waterlogging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.drainage_ridges",
+      "crop_type": "tomato",
+      "recommendation_type": "drainage_ridges",
+      "language_code": "st",
+      "text": "[TODO:ST] Clear furrows between tomato beds before heavy rain to prevent root rot and waterlogging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.crop_rotation",
+      "crop_type": "tomato",
+      "recommendation_type": "crop_rotation",
+      "language_code": "en",
+      "text": "Rotate tomato beds away from potato, pepper, and eggplant for at least 2 seasons.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.crop_rotation",
+      "crop_type": "tomato",
+      "recommendation_type": "crop_rotation",
+      "language_code": "sw",
+      "text": "[TODO:SW] Rotate tomato beds away from potato, pepper, and eggplant for at least 2 seasons.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.crop_rotation",
+      "crop_type": "tomato",
+      "recommendation_type": "crop_rotation",
+      "language_code": "fr",
+      "text": "[TODO:FR] Rotate tomato beds away from potato, pepper, and eggplant for at least 2 seasons.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.crop_rotation",
+      "crop_type": "tomato",
+      "recommendation_type": "crop_rotation",
+      "language_code": "pt",
+      "text": "[TODO:PT] Rotate tomato beds away from potato, pepper, and eggplant for at least 2 seasons.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.crop_rotation",
+      "crop_type": "tomato",
+      "recommendation_type": "crop_rotation",
+      "language_code": "ts",
+      "text": "[TODO:TS] Rotate tomato beds away from potato, pepper, and eggplant for at least 2 seasons.",
+      "audio_url": "/static/audio/ts/tomato_crop_rotation.mp3"
+    },
+    {
+      "template_id": "tomato.crop_rotation",
+      "crop_type": "tomato",
+      "recommendation_type": "crop_rotation",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Rotate tomato beds away from potato, pepper, and eggplant for at least 2 seasons.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.crop_rotation",
+      "crop_type": "tomato",
+      "recommendation_type": "crop_rotation",
+      "language_code": "st",
+      "text": "[TODO:ST] Rotate tomato beds away from potato, pepper, and eggplant for at least 2 seasons.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.seedling_hardening",
+      "crop_type": "tomato",
+      "recommendation_type": "seedling_hardening",
+      "language_code": "en",
+      "text": "Harden tomato seedlings in partial sun for 5 days before transplanting.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.seedling_hardening",
+      "crop_type": "tomato",
+      "recommendation_type": "seedling_hardening",
+      "language_code": "sw",
+      "text": "[TODO:SW] Harden tomato seedlings in partial sun for 5 days before transplanting.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.seedling_hardening",
+      "crop_type": "tomato",
+      "recommendation_type": "seedling_hardening",
+      "language_code": "fr",
+      "text": "[TODO:FR] Harden tomato seedlings in partial sun for 5 days before transplanting.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.seedling_hardening",
+      "crop_type": "tomato",
+      "recommendation_type": "seedling_hardening",
+      "language_code": "pt",
+      "text": "[TODO:PT] Harden tomato seedlings in partial sun for 5 days before transplanting.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.seedling_hardening",
+      "crop_type": "tomato",
+      "recommendation_type": "seedling_hardening",
+      "language_code": "ts",
+      "text": "[TODO:TS] Harden tomato seedlings in partial sun for 5 days before transplanting.",
+      "audio_url": "/static/audio/ts/tomato_seedling_hardening.mp3"
+    },
+    {
+      "template_id": "tomato.seedling_hardening",
+      "crop_type": "tomato",
+      "recommendation_type": "seedling_hardening",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Harden tomato seedlings in partial sun for 5 days before transplanting.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.seedling_hardening",
+      "crop_type": "tomato",
+      "recommendation_type": "seedling_hardening",
+      "language_code": "st",
+      "text": "[TODO:ST] Harden tomato seedlings in partial sun for 5 days before transplanting.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.weed_border",
+      "crop_type": "tomato",
+      "recommendation_type": "weed_border",
+      "language_code": "en",
+      "text": "Clear weeds within 3 metres of tomato beds to reduce whitefly and virus reservoirs.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.weed_border",
+      "crop_type": "tomato",
+      "recommendation_type": "weed_border",
+      "language_code": "sw",
+      "text": "[TODO:SW] Clear weeds within 3 metres of tomato beds to reduce whitefly and virus reservoirs.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.weed_border",
+      "crop_type": "tomato",
+      "recommendation_type": "weed_border",
+      "language_code": "fr",
+      "text": "[TODO:FR] Clear weeds within 3 metres of tomato beds to reduce whitefly and virus reservoirs.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.weed_border",
+      "crop_type": "tomato",
+      "recommendation_type": "weed_border",
+      "language_code": "pt",
+      "text": "[TODO:PT] Clear weeds within 3 metres of tomato beds to reduce whitefly and virus reservoirs.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.weed_border",
+      "crop_type": "tomato",
+      "recommendation_type": "weed_border",
+      "language_code": "ts",
+      "text": "[TODO:TS] Clear weeds within 3 metres of tomato beds to reduce whitefly and virus reservoirs.",
+      "audio_url": "/static/audio/ts/tomato_weed_border.mp3"
+    },
+    {
+      "template_id": "tomato.weed_border",
+      "crop_type": "tomato",
+      "recommendation_type": "weed_border",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Clear weeds within 3 metres of tomato beds to reduce whitefly and virus reservoirs.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.weed_border",
+      "crop_type": "tomato",
+      "recommendation_type": "weed_border",
+      "language_code": "st",
+      "text": "[TODO:ST] Clear weeds within 3 metres of tomato beds to reduce whitefly and virus reservoirs.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.harvest_early_storm",
+      "crop_type": "tomato",
+      "recommendation_type": "harvest_early_storm",
+      "language_code": "en",
+      "text": "Harvest mature-green and breaker-stage tomatoes ahead of forecast heavy rain to protect quality.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.harvest_early_storm",
+      "crop_type": "tomato",
+      "recommendation_type": "harvest_early_storm",
+      "language_code": "sw",
+      "text": "[TODO:SW] Harvest mature-green and breaker-stage tomatoes ahead of forecast heavy rain to protect quality.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.harvest_early_storm",
+      "crop_type": "tomato",
+      "recommendation_type": "harvest_early_storm",
+      "language_code": "fr",
+      "text": "[TODO:FR] Harvest mature-green and breaker-stage tomatoes ahead of forecast heavy rain to protect quality.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.harvest_early_storm",
+      "crop_type": "tomato",
+      "recommendation_type": "harvest_early_storm",
+      "language_code": "pt",
+      "text": "[TODO:PT] Harvest mature-green and breaker-stage tomatoes ahead of forecast heavy rain to protect quality.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.harvest_early_storm",
+      "crop_type": "tomato",
+      "recommendation_type": "harvest_early_storm",
+      "language_code": "ts",
+      "text": "[TODO:TS] Harvest mature-green and breaker-stage tomatoes ahead of forecast heavy rain to protect quality.",
+      "audio_url": "/static/audio/ts/tomato_harvest_early_storm.mp3"
+    },
+    {
+      "template_id": "tomato.harvest_early_storm",
+      "crop_type": "tomato",
+      "recommendation_type": "harvest_early_storm",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Harvest mature-green and breaker-stage tomatoes ahead of forecast heavy rain to protect quality.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.harvest_early_storm",
+      "crop_type": "tomato",
+      "recommendation_type": "harvest_early_storm",
+      "language_code": "st",
+      "text": "[TODO:ST] Harvest mature-green and breaker-stage tomatoes ahead of forecast heavy rain to protect quality.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.tool_disinfection",
+      "crop_type": "tomato",
+      "recommendation_type": "tool_disinfection",
+      "language_code": "en",
+      "text": "Wash pruning shears and hands with soap water between tomato rows to avoid spreading virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.tool_disinfection",
+      "crop_type": "tomato",
+      "recommendation_type": "tool_disinfection",
+      "language_code": "sw",
+      "text": "[TODO:SW] Wash pruning shears and hands with soap water between tomato rows to avoid spreading virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.tool_disinfection",
+      "crop_type": "tomato",
+      "recommendation_type": "tool_disinfection",
+      "language_code": "fr",
+      "text": "[TODO:FR] Wash pruning shears and hands with soap water between tomato rows to avoid spreading virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.tool_disinfection",
+      "crop_type": "tomato",
+      "recommendation_type": "tool_disinfection",
+      "language_code": "pt",
+      "text": "[TODO:PT] Wash pruning shears and hands with soap water between tomato rows to avoid spreading virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.tool_disinfection",
+      "crop_type": "tomato",
+      "recommendation_type": "tool_disinfection",
+      "language_code": "ts",
+      "text": "[TODO:TS] Wash pruning shears and hands with soap water between tomato rows to avoid spreading virus.",
+      "audio_url": "/static/audio/ts/tomato_tool_disinfection.mp3"
+    },
+    {
+      "template_id": "tomato.tool_disinfection",
+      "crop_type": "tomato",
+      "recommendation_type": "tool_disinfection",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Wash pruning shears and hands with soap water between tomato rows to avoid spreading virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.tool_disinfection",
+      "crop_type": "tomato",
+      "recommendation_type": "tool_disinfection",
+      "language_code": "st",
+      "text": "[TODO:ST] Wash pruning shears and hands with soap water between tomato rows to avoid spreading virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.potassium_fruiting",
+      "crop_type": "tomato",
+      "recommendation_type": "potassium_fruiting",
+      "language_code": "en",
+      "text": "Supply potassium-rich fertiliser during flowering and fruit set for firmer tomatoes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.potassium_fruiting",
+      "crop_type": "tomato",
+      "recommendation_type": "potassium_fruiting",
+      "language_code": "sw",
+      "text": "[TODO:SW] Supply potassium-rich fertiliser during flowering and fruit set for firmer tomatoes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.potassium_fruiting",
+      "crop_type": "tomato",
+      "recommendation_type": "potassium_fruiting",
+      "language_code": "fr",
+      "text": "[TODO:FR] Supply potassium-rich fertiliser during flowering and fruit set for firmer tomatoes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.potassium_fruiting",
+      "crop_type": "tomato",
+      "recommendation_type": "potassium_fruiting",
+      "language_code": "pt",
+      "text": "[TODO:PT] Supply potassium-rich fertiliser during flowering and fruit set for firmer tomatoes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.potassium_fruiting",
+      "crop_type": "tomato",
+      "recommendation_type": "potassium_fruiting",
+      "language_code": "ts",
+      "text": "[TODO:TS] Supply potassium-rich fertiliser during flowering and fruit set for firmer tomatoes.",
+      "audio_url": "/static/audio/ts/tomato_potassium_fruiting.mp3"
+    },
+    {
+      "template_id": "tomato.potassium_fruiting",
+      "crop_type": "tomato",
+      "recommendation_type": "potassium_fruiting",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Supply potassium-rich fertiliser during flowering and fruit set for firmer tomatoes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.potassium_fruiting",
+      "crop_type": "tomato",
+      "recommendation_type": "potassium_fruiting",
+      "language_code": "st",
+      "text": "[TODO:ST] Supply potassium-rich fertiliser during flowering and fruit set for firmer tomatoes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.heat_shade_stress",
+      "crop_type": "tomato",
+      "recommendation_type": "heat_shade_stress",
+      "language_code": "en",
+      "text": "During hot dry spells, irrigate early morning and maintain mulch to prevent flower drop.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.heat_shade_stress",
+      "crop_type": "tomato",
+      "recommendation_type": "heat_shade_stress",
+      "language_code": "sw",
+      "text": "[TODO:SW] During hot dry spells, irrigate early morning and maintain mulch to prevent flower drop.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.heat_shade_stress",
+      "crop_type": "tomato",
+      "recommendation_type": "heat_shade_stress",
+      "language_code": "fr",
+      "text": "[TODO:FR] During hot dry spells, irrigate early morning and maintain mulch to prevent flower drop.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.heat_shade_stress",
+      "crop_type": "tomato",
+      "recommendation_type": "heat_shade_stress",
+      "language_code": "pt",
+      "text": "[TODO:PT] During hot dry spells, irrigate early morning and maintain mulch to prevent flower drop.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.heat_shade_stress",
+      "crop_type": "tomato",
+      "recommendation_type": "heat_shade_stress",
+      "language_code": "ts",
+      "text": "[TODO:TS] During hot dry spells, irrigate early morning and maintain mulch to prevent flower drop.",
+      "audio_url": "/static/audio/ts/tomato_heat_shade_stress.mp3"
+    },
+    {
+      "template_id": "tomato.heat_shade_stress",
+      "crop_type": "tomato",
+      "recommendation_type": "heat_shade_stress",
+      "language_code": "zu",
+      "text": "[TODO:ZU] During hot dry spells, irrigate early morning and maintain mulch to prevent flower drop.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.heat_shade_stress",
+      "crop_type": "tomato",
+      "recommendation_type": "heat_shade_stress",
+      "language_code": "st",
+      "text": "[TODO:ST] During hot dry spells, irrigate early morning and maintain mulch to prevent flower drop.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.scout_twice_weekly",
+      "crop_type": "tomato",
+      "recommendation_type": "scout_twice_weekly",
+      "language_code": "en",
+      "text": "Scout 10 tomato plants per block twice weekly, checking both upper and lower leaf surfaces.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.scout_twice_weekly",
+      "crop_type": "tomato",
+      "recommendation_type": "scout_twice_weekly",
+      "language_code": "sw",
+      "text": "[TODO:SW] Scout 10 tomato plants per block twice weekly, checking both upper and lower leaf surfaces.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.scout_twice_weekly",
+      "crop_type": "tomato",
+      "recommendation_type": "scout_twice_weekly",
+      "language_code": "fr",
+      "text": "[TODO:FR] Scout 10 tomato plants per block twice weekly, checking both upper and lower leaf surfaces.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.scout_twice_weekly",
+      "crop_type": "tomato",
+      "recommendation_type": "scout_twice_weekly",
+      "language_code": "pt",
+      "text": "[TODO:PT] Scout 10 tomato plants per block twice weekly, checking both upper and lower leaf surfaces.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.scout_twice_weekly",
+      "crop_type": "tomato",
+      "recommendation_type": "scout_twice_weekly",
+      "language_code": "ts",
+      "text": "[TODO:TS] Scout 10 tomato plants per block twice weekly, checking both upper and lower leaf surfaces.",
+      "audio_url": "/static/audio/ts/tomato_scout_twice_weekly.mp3"
+    },
+    {
+      "template_id": "tomato.scout_twice_weekly",
+      "crop_type": "tomato",
+      "recommendation_type": "scout_twice_weekly",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Scout 10 tomato plants per block twice weekly, checking both upper and lower leaf surfaces.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.scout_twice_weekly",
+      "crop_type": "tomato",
+      "recommendation_type": "scout_twice_weekly",
+      "language_code": "st",
+      "text": "[TODO:ST] Scout 10 tomato plants per block twice weekly, checking both upper and lower leaf surfaces.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.extension_confirm",
+      "crop_type": "tomato",
+      "recommendation_type": "extension_confirm",
+      "language_code": "en",
+      "text": "Share unusual leaf spots with your local agricultural extension officer before buying new chemicals.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.extension_confirm",
+      "crop_type": "tomato",
+      "recommendation_type": "extension_confirm",
+      "language_code": "sw",
+      "text": "[TODO:SW] Share unusual leaf spots with your local agricultural extension officer before buying new chemicals.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.extension_confirm",
+      "crop_type": "tomato",
+      "recommendation_type": "extension_confirm",
+      "language_code": "fr",
+      "text": "[TODO:FR] Share unusual leaf spots with your local agricultural extension officer before buying new chemicals.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.extension_confirm",
+      "crop_type": "tomato",
+      "recommendation_type": "extension_confirm",
+      "language_code": "pt",
+      "text": "[TODO:PT] Share unusual leaf spots with your local agricultural extension officer before buying new chemicals.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.extension_confirm",
+      "crop_type": "tomato",
+      "recommendation_type": "extension_confirm",
+      "language_code": "ts",
+      "text": "[TODO:TS] Share unusual leaf spots with your local agricultural extension officer before buying new chemicals.",
+      "audio_url": "/static/audio/ts/tomato_extension_confirm.mp3"
+    },
+    {
+      "template_id": "tomato.extension_confirm",
+      "crop_type": "tomato",
+      "recommendation_type": "extension_confirm",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Share unusual leaf spots with your local agricultural extension officer before buying new chemicals.",
+      "audio_url": null
+    },
+    {
+      "template_id": "tomato.extension_confirm",
+      "crop_type": "tomato",
+      "recommendation_type": "extension_confirm",
+      "language_code": "st",
+      "text": "[TODO:ST] Share unusual leaf spots with your local agricultural extension officer before buying new chemicals.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.early_blight_spray",
+      "crop_type": "potato",
+      "recommendation_type": "early_blight_spray",
+      "language_code": "en",
+      "text": "Monitor lower potato leaves for concentric brown rings; apply protective fungicide before humid rain after consulting an extension officer.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.early_blight_spray",
+      "crop_type": "potato",
+      "recommendation_type": "early_blight_spray",
+      "language_code": "sw",
+      "text": "Fuatilia majani ya chini ya viazi kwa madoa ya kahawia; pulizia dawa ya ukungu kabla ya mvua baada ya kushauriana na afisa ugani.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.early_blight_spray",
+      "crop_type": "potato",
+      "recommendation_type": "early_blight_spray",
+      "language_code": "fr",
+      "text": "Surveillez les feuilles basses des pommes de terre pour les taches brunes ; appliquez un fongicide avant la pluie après avis du vulgarisateur.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.early_blight_spray",
+      "crop_type": "potato",
+      "recommendation_type": "early_blight_spray",
+      "language_code": "pt",
+      "text": "Monitorize folhas inferiores da batateira para manchas castanhas; aplique fungicida antes da chuva após consultar o extensionista.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.early_blight_spray",
+      "crop_type": "potato",
+      "recommendation_type": "early_blight_spray",
+      "language_code": "ts",
+      "text": "Languta matluka ya le hansi ya mazambana ku vona mavala ya buraweni; chela murhi wo sirhelela endzhaku ko vutisa mutirhi wa vurimi.",
+      "audio_url": "/static/audio/ts/potato_early_blight_spray.mp3"
+    },
+    {
+      "template_id": "potato.early_blight_spray",
+      "crop_type": "potato",
+      "recommendation_type": "early_blight_spray",
+      "language_code": "zu",
+      "text": "Bheka amaqabunga aphansi amazambane ngamabala ansundu; fafaza umuthi wesikhunta ngemva kokubonisana nomeluleki.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.early_blight_spray",
+      "crop_type": "potato",
+      "recommendation_type": "early_blight_spray",
+      "language_code": "st",
+      "text": "Sheba mahlaku a tlase a ditapole bakeng sa matheba a sootho; fafatsa sebolaya-fungus kamora ho bua le mohlanka wa temo.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.verticillium_wilt_rogue",
+      "crop_type": "potato",
+      "recommendation_type": "verticillium_wilt_rogue",
+      "language_code": "en",
+      "text": "If one side of potato stems wilts and yellows, flag the plants, avoid saving seed tubers from them, and consult an extension officer.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.verticillium_wilt_rogue",
+      "crop_type": "potato",
+      "recommendation_type": "verticillium_wilt_rogue",
+      "language_code": "sw",
+      "text": "Ikiwa upande mmoja wa shina la viazi unanyauka, weka alama, usihifadhi mbegu kutoka kwake, na shauriana na afisa ugani.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.verticillium_wilt_rogue",
+      "crop_type": "potato",
+      "recommendation_type": "verticillium_wilt_rogue",
+      "language_code": "fr",
+      "text": "Si un côté des tiges de pomme de terre flétrit, marquez les plants, ne gardez pas leurs tubercules comme semences et consultez un vulgarisateur.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.verticillium_wilt_rogue",
+      "crop_type": "potato",
+      "recommendation_type": "verticillium_wilt_rogue",
+      "language_code": "pt",
+      "text": "Se um lado dos caules da batateira murchar, marque as plantas, não guarde sementes delas e consulte um extensionista.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.verticillium_wilt_rogue",
+      "crop_type": "potato",
+      "recommendation_type": "verticillium_wilt_rogue",
+      "language_code": "ts",
+      "text": "Loko tlhelo rin'we ra nsinya wa mazambana ri vuna, fungha swimilani u nga hlayisi mbewu ya swona, vutisa mutirhi wa vurimi.",
+      "audio_url": "/static/audio/ts/potato_verticillium_wilt_rogue.mp3"
+    },
+    {
+      "template_id": "potato.verticillium_wilt_rogue",
+      "crop_type": "potato",
+      "recommendation_type": "verticillium_wilt_rogue",
+      "language_code": "zu",
+      "text": "Uma uhlangothi olulodwa lwesiqu samazambane lubuna, maka izitshalo ungagcini imbewu yazo, uxhumane nomeluleki.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.verticillium_wilt_rogue",
+      "crop_type": "potato",
+      "recommendation_type": "verticillium_wilt_rogue",
+      "language_code": "st",
+      "text": "Ha lehlakore le leng la ditapole le pona, tshwaya dimela o se ke wa boloka peo ya tsona, mme o buisane le mohlanka wa temo.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.certified_seed_tubers",
+      "crop_type": "potato",
+      "recommendation_type": "certified_seed_tubers",
+      "language_code": "en",
+      "text": "Plant certified disease-free seed potatoes to prevent Verticillium wilt and virus carryover.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.certified_seed_tubers",
+      "crop_type": "potato",
+      "recommendation_type": "certified_seed_tubers",
+      "language_code": "sw",
+      "text": "[TODO:SW] Plant certified disease-free seed potatoes to prevent Verticillium wilt and virus carryover.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.certified_seed_tubers",
+      "crop_type": "potato",
+      "recommendation_type": "certified_seed_tubers",
+      "language_code": "fr",
+      "text": "[TODO:FR] Plant certified disease-free seed potatoes to prevent Verticillium wilt and virus carryover.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.certified_seed_tubers",
+      "crop_type": "potato",
+      "recommendation_type": "certified_seed_tubers",
+      "language_code": "pt",
+      "text": "[TODO:PT] Plant certified disease-free seed potatoes to prevent Verticillium wilt and virus carryover.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.certified_seed_tubers",
+      "crop_type": "potato",
+      "recommendation_type": "certified_seed_tubers",
+      "language_code": "ts",
+      "text": "[TODO:TS] Plant certified disease-free seed potatoes to prevent Verticillium wilt and virus carryover.",
+      "audio_url": "/static/audio/ts/potato_certified_seed_tubers.mp3"
+    },
+    {
+      "template_id": "potato.certified_seed_tubers",
+      "crop_type": "potato",
+      "recommendation_type": "certified_seed_tubers",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Plant certified disease-free seed potatoes to prevent Verticillium wilt and virus carryover.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.certified_seed_tubers",
+      "crop_type": "potato",
+      "recommendation_type": "certified_seed_tubers",
+      "language_code": "st",
+      "text": "[TODO:ST] Plant certified disease-free seed potatoes to prevent Verticillium wilt and virus carryover.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.earthing_up",
+      "crop_type": "potato",
+      "recommendation_type": "earthing_up",
+      "language_code": "en",
+      "text": "Hill soil 15–20 cm around potato stems to protect developing tubers from greening and blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.earthing_up",
+      "crop_type": "potato",
+      "recommendation_type": "earthing_up",
+      "language_code": "sw",
+      "text": "[TODO:SW] Hill soil 15–20 cm around potato stems to protect developing tubers from greening and blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.earthing_up",
+      "crop_type": "potato",
+      "recommendation_type": "earthing_up",
+      "language_code": "fr",
+      "text": "[TODO:FR] Hill soil 15–20 cm around potato stems to protect developing tubers from greening and blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.earthing_up",
+      "crop_type": "potato",
+      "recommendation_type": "earthing_up",
+      "language_code": "pt",
+      "text": "[TODO:PT] Hill soil 15–20 cm around potato stems to protect developing tubers from greening and blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.earthing_up",
+      "crop_type": "potato",
+      "recommendation_type": "earthing_up",
+      "language_code": "ts",
+      "text": "[TODO:TS] Hill soil 15–20 cm around potato stems to protect developing tubers from greening and blight spores.",
+      "audio_url": "/static/audio/ts/potato_earthing_up.mp3"
+    },
+    {
+      "template_id": "potato.earthing_up",
+      "crop_type": "potato",
+      "recommendation_type": "earthing_up",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Hill soil 15–20 cm around potato stems to protect developing tubers from greening and blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.earthing_up",
+      "crop_type": "potato",
+      "recommendation_type": "earthing_up",
+      "language_code": "st",
+      "text": "[TODO:ST] Hill soil 15–20 cm around potato stems to protect developing tubers from greening and blight spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.drainage_furrows",
+      "crop_type": "potato",
+      "recommendation_type": "drainage_furrows",
+      "language_code": "en",
+      "text": "Open drainage outlets along potato ridges before heavy rain to avoid tuber rot.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.drainage_furrows",
+      "crop_type": "potato",
+      "recommendation_type": "drainage_furrows",
+      "language_code": "sw",
+      "text": "[TODO:SW] Open drainage outlets along potato ridges before heavy rain to avoid tuber rot.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.drainage_furrows",
+      "crop_type": "potato",
+      "recommendation_type": "drainage_furrows",
+      "language_code": "fr",
+      "text": "[TODO:FR] Open drainage outlets along potato ridges before heavy rain to avoid tuber rot.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.drainage_furrows",
+      "crop_type": "potato",
+      "recommendation_type": "drainage_furrows",
+      "language_code": "pt",
+      "text": "[TODO:PT] Open drainage outlets along potato ridges before heavy rain to avoid tuber rot.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.drainage_furrows",
+      "crop_type": "potato",
+      "recommendation_type": "drainage_furrows",
+      "language_code": "ts",
+      "text": "[TODO:TS] Open drainage outlets along potato ridges before heavy rain to avoid tuber rot.",
+      "audio_url": "/static/audio/ts/potato_drainage_furrows.mp3"
+    },
+    {
+      "template_id": "potato.drainage_furrows",
+      "crop_type": "potato",
+      "recommendation_type": "drainage_furrows",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Open drainage outlets along potato ridges before heavy rain to avoid tuber rot.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.drainage_furrows",
+      "crop_type": "potato",
+      "recommendation_type": "drainage_furrows",
+      "language_code": "st",
+      "text": "[TODO:ST] Open drainage outlets along potato ridges before heavy rain to avoid tuber rot.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.rotation_non_solanaceae",
+      "crop_type": "potato",
+      "recommendation_type": "rotation_non_solanaceae",
+      "language_code": "en",
+      "text": "Rotate potato plots with maize, wheat, or legumes for 3 seasons to break soil-borne Verticillium.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.rotation_non_solanaceae",
+      "crop_type": "potato",
+      "recommendation_type": "rotation_non_solanaceae",
+      "language_code": "sw",
+      "text": "[TODO:SW] Rotate potato plots with maize, wheat, or legumes for 3 seasons to break soil-borne Verticillium.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.rotation_non_solanaceae",
+      "crop_type": "potato",
+      "recommendation_type": "rotation_non_solanaceae",
+      "language_code": "fr",
+      "text": "[TODO:FR] Rotate potato plots with maize, wheat, or legumes for 3 seasons to break soil-borne Verticillium.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.rotation_non_solanaceae",
+      "crop_type": "potato",
+      "recommendation_type": "rotation_non_solanaceae",
+      "language_code": "pt",
+      "text": "[TODO:PT] Rotate potato plots with maize, wheat, or legumes for 3 seasons to break soil-borne Verticillium.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.rotation_non_solanaceae",
+      "crop_type": "potato",
+      "recommendation_type": "rotation_non_solanaceae",
+      "language_code": "ts",
+      "text": "[TODO:TS] Rotate potato plots with maize, wheat, or legumes for 3 seasons to break soil-borne Verticillium.",
+      "audio_url": "/static/audio/ts/potato_rotation_non_solanaceae.mp3"
+    },
+    {
+      "template_id": "potato.rotation_non_solanaceae",
+      "crop_type": "potato",
+      "recommendation_type": "rotation_non_solanaceae",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Rotate potato plots with maize, wheat, or legumes for 3 seasons to break soil-borne Verticillium.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.rotation_non_solanaceae",
+      "crop_type": "potato",
+      "recommendation_type": "rotation_non_solanaceae",
+      "language_code": "st",
+      "text": "[TODO:ST] Rotate potato plots with maize, wheat, or legumes for 3 seasons to break soil-borne Verticillium.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.soil_ph_potato",
+      "crop_type": "potato",
+      "recommendation_type": "soil_ph_potato",
+      "language_code": "en",
+      "text": "Potatoes thrive at pH 5.0–6.2; avoid over-liming which increases common scab risk.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.soil_ph_potato",
+      "crop_type": "potato",
+      "recommendation_type": "soil_ph_potato",
+      "language_code": "sw",
+      "text": "[TODO:SW] Potatoes thrive at pH 5.0–6.2; avoid over-liming which increases common scab risk.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.soil_ph_potato",
+      "crop_type": "potato",
+      "recommendation_type": "soil_ph_potato",
+      "language_code": "fr",
+      "text": "[TODO:FR] Potatoes thrive at pH 5.0–6.2; avoid over-liming which increases common scab risk.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.soil_ph_potato",
+      "crop_type": "potato",
+      "recommendation_type": "soil_ph_potato",
+      "language_code": "pt",
+      "text": "[TODO:PT] Potatoes thrive at pH 5.0–6.2; avoid over-liming which increases common scab risk.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.soil_ph_potato",
+      "crop_type": "potato",
+      "recommendation_type": "soil_ph_potato",
+      "language_code": "ts",
+      "text": "[TODO:TS] Potatoes thrive at pH 5.0–6.2; avoid over-liming which increases common scab risk.",
+      "audio_url": "/static/audio/ts/potato_soil_ph_potato.mp3"
+    },
+    {
+      "template_id": "potato.soil_ph_potato",
+      "crop_type": "potato",
+      "recommendation_type": "soil_ph_potato",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Potatoes thrive at pH 5.0–6.2; avoid over-liming which increases common scab risk.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.soil_ph_potato",
+      "crop_type": "potato",
+      "recommendation_type": "soil_ph_potato",
+      "language_code": "st",
+      "text": "[TODO:ST] Potatoes thrive at pH 5.0–6.2; avoid over-liming which increases common scab risk.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.potassium_bulking",
+      "crop_type": "potato",
+      "recommendation_type": "potassium_bulking",
+      "language_code": "en",
+      "text": "Ensure adequate potassium during tuber bulking for higher marketable yield.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.potassium_bulking",
+      "crop_type": "potato",
+      "recommendation_type": "potassium_bulking",
+      "language_code": "sw",
+      "text": "[TODO:SW] Ensure adequate potassium during tuber bulking for higher marketable yield.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.potassium_bulking",
+      "crop_type": "potato",
+      "recommendation_type": "potassium_bulking",
+      "language_code": "fr",
+      "text": "[TODO:FR] Ensure adequate potassium during tuber bulking for higher marketable yield.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.potassium_bulking",
+      "crop_type": "potato",
+      "recommendation_type": "potassium_bulking",
+      "language_code": "pt",
+      "text": "[TODO:PT] Ensure adequate potassium during tuber bulking for higher marketable yield.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.potassium_bulking",
+      "crop_type": "potato",
+      "recommendation_type": "potassium_bulking",
+      "language_code": "ts",
+      "text": "[TODO:TS] Ensure adequate potassium during tuber bulking for higher marketable yield.",
+      "audio_url": "/static/audio/ts/potato_potassium_bulking.mp3"
+    },
+    {
+      "template_id": "potato.potassium_bulking",
+      "crop_type": "potato",
+      "recommendation_type": "potassium_bulking",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Ensure adequate potassium during tuber bulking for higher marketable yield.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.potassium_bulking",
+      "crop_type": "potato",
+      "recommendation_type": "potassium_bulking",
+      "language_code": "st",
+      "text": "[TODO:ST] Ensure adequate potassium during tuber bulking for higher marketable yield.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.irrigation_even",
+      "crop_type": "potato",
+      "recommendation_type": "irrigation_even",
+      "language_code": "en",
+      "text": "Keep moisture even during tuber initiation to avoid hollow heart and growth cracks.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.irrigation_even",
+      "crop_type": "potato",
+      "recommendation_type": "irrigation_even",
+      "language_code": "sw",
+      "text": "[TODO:SW] Keep moisture even during tuber initiation to avoid hollow heart and growth cracks.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.irrigation_even",
+      "crop_type": "potato",
+      "recommendation_type": "irrigation_even",
+      "language_code": "fr",
+      "text": "[TODO:FR] Keep moisture even during tuber initiation to avoid hollow heart and growth cracks.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.irrigation_even",
+      "crop_type": "potato",
+      "recommendation_type": "irrigation_even",
+      "language_code": "pt",
+      "text": "[TODO:PT] Keep moisture even during tuber initiation to avoid hollow heart and growth cracks.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.irrigation_even",
+      "crop_type": "potato",
+      "recommendation_type": "irrigation_even",
+      "language_code": "ts",
+      "text": "[TODO:TS] Keep moisture even during tuber initiation to avoid hollow heart and growth cracks.",
+      "audio_url": "/static/audio/ts/potato_irrigation_even.mp3"
+    },
+    {
+      "template_id": "potato.irrigation_even",
+      "crop_type": "potato",
+      "recommendation_type": "irrigation_even",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Keep moisture even during tuber initiation to avoid hollow heart and growth cracks.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.irrigation_even",
+      "crop_type": "potato",
+      "recommendation_type": "irrigation_even",
+      "language_code": "st",
+      "text": "[TODO:ST] Keep moisture even during tuber initiation to avoid hollow heart and growth cracks.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.haulm_removal",
+      "crop_type": "potato",
+      "recommendation_type": "haulm_removal",
+      "language_code": "en",
+      "text": "Cut and remove blighted potato haulms 10–14 days before harvest to protect tubers from spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.haulm_removal",
+      "crop_type": "potato",
+      "recommendation_type": "haulm_removal",
+      "language_code": "sw",
+      "text": "[TODO:SW] Cut and remove blighted potato haulms 10–14 days before harvest to protect tubers from spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.haulm_removal",
+      "crop_type": "potato",
+      "recommendation_type": "haulm_removal",
+      "language_code": "fr",
+      "text": "[TODO:FR] Cut and remove blighted potato haulms 10–14 days before harvest to protect tubers from spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.haulm_removal",
+      "crop_type": "potato",
+      "recommendation_type": "haulm_removal",
+      "language_code": "pt",
+      "text": "[TODO:PT] Cut and remove blighted potato haulms 10–14 days before harvest to protect tubers from spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.haulm_removal",
+      "crop_type": "potato",
+      "recommendation_type": "haulm_removal",
+      "language_code": "ts",
+      "text": "[TODO:TS] Cut and remove blighted potato haulms 10–14 days before harvest to protect tubers from spores.",
+      "audio_url": "/static/audio/ts/potato_haulm_removal.mp3"
+    },
+    {
+      "template_id": "potato.haulm_removal",
+      "crop_type": "potato",
+      "recommendation_type": "haulm_removal",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Cut and remove blighted potato haulms 10–14 days before harvest to protect tubers from spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.haulm_removal",
+      "crop_type": "potato",
+      "recommendation_type": "haulm_removal",
+      "language_code": "st",
+      "text": "[TODO:ST] Cut and remove blighted potato haulms 10–14 days before harvest to protect tubers from spores.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.sanitise_equipment",
+      "crop_type": "potato",
+      "recommendation_type": "sanitise_equipment",
+      "language_code": "en",
+      "text": "Clean hoes and boots when moving from a wilted potato plot to a healthy block.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.sanitise_equipment",
+      "crop_type": "potato",
+      "recommendation_type": "sanitise_equipment",
+      "language_code": "sw",
+      "text": "[TODO:SW] Clean hoes and boots when moving from a wilted potato plot to a healthy block.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.sanitise_equipment",
+      "crop_type": "potato",
+      "recommendation_type": "sanitise_equipment",
+      "language_code": "fr",
+      "text": "[TODO:FR] Clean hoes and boots when moving from a wilted potato plot to a healthy block.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.sanitise_equipment",
+      "crop_type": "potato",
+      "recommendation_type": "sanitise_equipment",
+      "language_code": "pt",
+      "text": "[TODO:PT] Clean hoes and boots when moving from a wilted potato plot to a healthy block.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.sanitise_equipment",
+      "crop_type": "potato",
+      "recommendation_type": "sanitise_equipment",
+      "language_code": "ts",
+      "text": "[TODO:TS] Clean hoes and boots when moving from a wilted potato plot to a healthy block.",
+      "audio_url": "/static/audio/ts/potato_sanitise_equipment.mp3"
+    },
+    {
+      "template_id": "potato.sanitise_equipment",
+      "crop_type": "potato",
+      "recommendation_type": "sanitise_equipment",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Clean hoes and boots when moving from a wilted potato plot to a healthy block.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.sanitise_equipment",
+      "crop_type": "potato",
+      "recommendation_type": "sanitise_equipment",
+      "language_code": "st",
+      "text": "[TODO:ST] Clean hoes and boots when moving from a wilted potato plot to a healthy block.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.weed_control_early",
+      "crop_type": "potato",
+      "recommendation_type": "weed_control_early",
+      "language_code": "en",
+      "text": "Weed potato beds within 3–4 weeks of emergence before canopy closes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.weed_control_early",
+      "crop_type": "potato",
+      "recommendation_type": "weed_control_early",
+      "language_code": "sw",
+      "text": "[TODO:SW] Weed potato beds within 3–4 weeks of emergence before canopy closes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.weed_control_early",
+      "crop_type": "potato",
+      "recommendation_type": "weed_control_early",
+      "language_code": "fr",
+      "text": "[TODO:FR] Weed potato beds within 3–4 weeks of emergence before canopy closes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.weed_control_early",
+      "crop_type": "potato",
+      "recommendation_type": "weed_control_early",
+      "language_code": "pt",
+      "text": "[TODO:PT] Weed potato beds within 3–4 weeks of emergence before canopy closes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.weed_control_early",
+      "crop_type": "potato",
+      "recommendation_type": "weed_control_early",
+      "language_code": "ts",
+      "text": "[TODO:TS] Weed potato beds within 3–4 weeks of emergence before canopy closes.",
+      "audio_url": "/static/audio/ts/potato_weed_control_early.mp3"
+    },
+    {
+      "template_id": "potato.weed_control_early",
+      "crop_type": "potato",
+      "recommendation_type": "weed_control_early",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Weed potato beds within 3–4 weeks of emergence before canopy closes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.weed_control_early",
+      "crop_type": "potato",
+      "recommendation_type": "weed_control_early",
+      "language_code": "st",
+      "text": "[TODO:ST] Weed potato beds within 3–4 weeks of emergence before canopy closes.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.harvest_dry_soil",
+      "crop_type": "potato",
+      "recommendation_type": "harvest_dry_soil",
+      "language_code": "en",
+      "text": "Harvest potatoes when soil is moist-dry, not waterlogged, to reduce bruising and rot in storage.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.harvest_dry_soil",
+      "crop_type": "potato",
+      "recommendation_type": "harvest_dry_soil",
+      "language_code": "sw",
+      "text": "[TODO:SW] Harvest potatoes when soil is moist-dry, not waterlogged, to reduce bruising and rot in storage.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.harvest_dry_soil",
+      "crop_type": "potato",
+      "recommendation_type": "harvest_dry_soil",
+      "language_code": "fr",
+      "text": "[TODO:FR] Harvest potatoes when soil is moist-dry, not waterlogged, to reduce bruising and rot in storage.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.harvest_dry_soil",
+      "crop_type": "potato",
+      "recommendation_type": "harvest_dry_soil",
+      "language_code": "pt",
+      "text": "[TODO:PT] Harvest potatoes when soil is moist-dry, not waterlogged, to reduce bruising and rot in storage.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.harvest_dry_soil",
+      "crop_type": "potato",
+      "recommendation_type": "harvest_dry_soil",
+      "language_code": "ts",
+      "text": "[TODO:TS] Harvest potatoes when soil is moist-dry, not waterlogged, to reduce bruising and rot in storage.",
+      "audio_url": "/static/audio/ts/potato_harvest_dry_soil.mp3"
+    },
+    {
+      "template_id": "potato.harvest_dry_soil",
+      "crop_type": "potato",
+      "recommendation_type": "harvest_dry_soil",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Harvest potatoes when soil is moist-dry, not waterlogged, to reduce bruising and rot in storage.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.harvest_dry_soil",
+      "crop_type": "potato",
+      "recommendation_type": "harvest_dry_soil",
+      "language_code": "st",
+      "text": "[TODO:ST] Harvest potatoes when soil is moist-dry, not waterlogged, to reduce bruising and rot in storage.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.cure_tubers_shade",
+      "crop_type": "potato",
+      "recommendation_type": "cure_tubers_shade",
+      "language_code": "en",
+      "text": "Cure harvested potatoes in a cool, dark, ventilated shed for 7–10 days before bagging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.cure_tubers_shade",
+      "crop_type": "potato",
+      "recommendation_type": "cure_tubers_shade",
+      "language_code": "sw",
+      "text": "[TODO:SW] Cure harvested potatoes in a cool, dark, ventilated shed for 7–10 days before bagging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.cure_tubers_shade",
+      "crop_type": "potato",
+      "recommendation_type": "cure_tubers_shade",
+      "language_code": "fr",
+      "text": "[TODO:FR] Cure harvested potatoes in a cool, dark, ventilated shed for 7–10 days before bagging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.cure_tubers_shade",
+      "crop_type": "potato",
+      "recommendation_type": "cure_tubers_shade",
+      "language_code": "pt",
+      "text": "[TODO:PT] Cure harvested potatoes in a cool, dark, ventilated shed for 7–10 days before bagging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.cure_tubers_shade",
+      "crop_type": "potato",
+      "recommendation_type": "cure_tubers_shade",
+      "language_code": "ts",
+      "text": "[TODO:TS] Cure harvested potatoes in a cool, dark, ventilated shed for 7–10 days before bagging.",
+      "audio_url": "/static/audio/ts/potato_cure_tubers_shade.mp3"
+    },
+    {
+      "template_id": "potato.cure_tubers_shade",
+      "crop_type": "potato",
+      "recommendation_type": "cure_tubers_shade",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Cure harvested potatoes in a cool, dark, ventilated shed for 7–10 days before bagging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.cure_tubers_shade",
+      "crop_type": "potato",
+      "recommendation_type": "cure_tubers_shade",
+      "language_code": "st",
+      "text": "[TODO:ST] Cure harvested potatoes in a cool, dark, ventilated shed for 7–10 days before bagging.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.aphid_scouting",
+      "crop_type": "potato",
+      "recommendation_type": "aphid_scouting",
+      "language_code": "en",
+      "text": "Check underside of upper potato leaves for aphids that transmit leafroll virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.aphid_scouting",
+      "crop_type": "potato",
+      "recommendation_type": "aphid_scouting",
+      "language_code": "sw",
+      "text": "[TODO:SW] Check underside of upper potato leaves for aphids that transmit leafroll virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.aphid_scouting",
+      "crop_type": "potato",
+      "recommendation_type": "aphid_scouting",
+      "language_code": "fr",
+      "text": "[TODO:FR] Check underside of upper potato leaves for aphids that transmit leafroll virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.aphid_scouting",
+      "crop_type": "potato",
+      "recommendation_type": "aphid_scouting",
+      "language_code": "pt",
+      "text": "[TODO:PT] Check underside of upper potato leaves for aphids that transmit leafroll virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.aphid_scouting",
+      "crop_type": "potato",
+      "recommendation_type": "aphid_scouting",
+      "language_code": "ts",
+      "text": "[TODO:TS] Check underside of upper potato leaves for aphids that transmit leafroll virus.",
+      "audio_url": "/static/audio/ts/potato_aphid_scouting.mp3"
+    },
+    {
+      "template_id": "potato.aphid_scouting",
+      "crop_type": "potato",
+      "recommendation_type": "aphid_scouting",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Check underside of upper potato leaves for aphids that transmit leafroll virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.aphid_scouting",
+      "crop_type": "potato",
+      "recommendation_type": "aphid_scouting",
+      "language_code": "st",
+      "text": "[TODO:ST] Check underside of upper potato leaves for aphids that transmit leafroll virus.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.phosphorus_planting",
+      "crop_type": "potato",
+      "recommendation_type": "phosphorus_planting",
+      "language_code": "en",
+      "text": "Place phosphorus fertiliser near the seed furrow at planting for strong root establishment.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.phosphorus_planting",
+      "crop_type": "potato",
+      "recommendation_type": "phosphorus_planting",
+      "language_code": "sw",
+      "text": "[TODO:SW] Place phosphorus fertiliser near the seed furrow at planting for strong root establishment.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.phosphorus_planting",
+      "crop_type": "potato",
+      "recommendation_type": "phosphorus_planting",
+      "language_code": "fr",
+      "text": "[TODO:FR] Place phosphorus fertiliser near the seed furrow at planting for strong root establishment.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.phosphorus_planting",
+      "crop_type": "potato",
+      "recommendation_type": "phosphorus_planting",
+      "language_code": "pt",
+      "text": "[TODO:PT] Place phosphorus fertiliser near the seed furrow at planting for strong root establishment.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.phosphorus_planting",
+      "crop_type": "potato",
+      "recommendation_type": "phosphorus_planting",
+      "language_code": "ts",
+      "text": "[TODO:TS] Place phosphorus fertiliser near the seed furrow at planting for strong root establishment.",
+      "audio_url": "/static/audio/ts/potato_phosphorus_planting.mp3"
+    },
+    {
+      "template_id": "potato.phosphorus_planting",
+      "crop_type": "potato",
+      "recommendation_type": "phosphorus_planting",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Place phosphorus fertiliser near the seed furrow at planting for strong root establishment.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.phosphorus_planting",
+      "crop_type": "potato",
+      "recommendation_type": "phosphorus_planting",
+      "language_code": "st",
+      "text": "[TODO:ST] Place phosphorus fertiliser near the seed furrow at planting for strong root establishment.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.mulch_heat_relief",
+      "crop_type": "potato",
+      "recommendation_type": "mulch_heat_relief",
+      "language_code": "en",
+      "text": "Use light straw mulch in warm regions to keep tuber zone cooler and retain soil moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.mulch_heat_relief",
+      "crop_type": "potato",
+      "recommendation_type": "mulch_heat_relief",
+      "language_code": "sw",
+      "text": "[TODO:SW] Use light straw mulch in warm regions to keep tuber zone cooler and retain soil moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.mulch_heat_relief",
+      "crop_type": "potato",
+      "recommendation_type": "mulch_heat_relief",
+      "language_code": "fr",
+      "text": "[TODO:FR] Use light straw mulch in warm regions to keep tuber zone cooler and retain soil moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.mulch_heat_relief",
+      "crop_type": "potato",
+      "recommendation_type": "mulch_heat_relief",
+      "language_code": "pt",
+      "text": "[TODO:PT] Use light straw mulch in warm regions to keep tuber zone cooler and retain soil moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.mulch_heat_relief",
+      "crop_type": "potato",
+      "recommendation_type": "mulch_heat_relief",
+      "language_code": "ts",
+      "text": "[TODO:TS] Use light straw mulch in warm regions to keep tuber zone cooler and retain soil moisture.",
+      "audio_url": "/static/audio/ts/potato_mulch_heat_relief.mp3"
+    },
+    {
+      "template_id": "potato.mulch_heat_relief",
+      "crop_type": "potato",
+      "recommendation_type": "mulch_heat_relief",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Use light straw mulch in warm regions to keep tuber zone cooler and retain soil moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.mulch_heat_relief",
+      "crop_type": "potato",
+      "recommendation_type": "mulch_heat_relief",
+      "language_code": "st",
+      "text": "[TODO:ST] Use light straw mulch in warm regions to keep tuber zone cooler and retain soil moisture.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.avoid_overhead_evening",
+      "crop_type": "potato",
+      "recommendation_type": "avoid_overhead_evening",
+      "language_code": "en",
+      "text": "Avoid evening overhead irrigation on potatoes so foliage dries before nightfall.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.avoid_overhead_evening",
+      "crop_type": "potato",
+      "recommendation_type": "avoid_overhead_evening",
+      "language_code": "sw",
+      "text": "[TODO:SW] Avoid evening overhead irrigation on potatoes so foliage dries before nightfall.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.avoid_overhead_evening",
+      "crop_type": "potato",
+      "recommendation_type": "avoid_overhead_evening",
+      "language_code": "fr",
+      "text": "[TODO:FR] Avoid evening overhead irrigation on potatoes so foliage dries before nightfall.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.avoid_overhead_evening",
+      "crop_type": "potato",
+      "recommendation_type": "avoid_overhead_evening",
+      "language_code": "pt",
+      "text": "[TODO:PT] Avoid evening overhead irrigation on potatoes so foliage dries before nightfall.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.avoid_overhead_evening",
+      "crop_type": "potato",
+      "recommendation_type": "avoid_overhead_evening",
+      "language_code": "ts",
+      "text": "[TODO:TS] Avoid evening overhead irrigation on potatoes so foliage dries before nightfall.",
+      "audio_url": "/static/audio/ts/potato_avoid_overhead_evening.mp3"
+    },
+    {
+      "template_id": "potato.avoid_overhead_evening",
+      "crop_type": "potato",
+      "recommendation_type": "avoid_overhead_evening",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Avoid evening overhead irrigation on potatoes so foliage dries before nightfall.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.avoid_overhead_evening",
+      "crop_type": "potato",
+      "recommendation_type": "avoid_overhead_evening",
+      "language_code": "st",
+      "text": "[TODO:ST] Avoid evening overhead irrigation on potatoes so foliage dries before nightfall.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.remove_volunteers",
+      "crop_type": "potato",
+      "recommendation_type": "remove_volunteers",
+      "language_code": "en",
+      "text": "Pull volunteer potato plants from last season's plots to eliminate early blight bridges.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.remove_volunteers",
+      "crop_type": "potato",
+      "recommendation_type": "remove_volunteers",
+      "language_code": "sw",
+      "text": "[TODO:SW] Pull volunteer potato plants from last season's plots to eliminate early blight bridges.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.remove_volunteers",
+      "crop_type": "potato",
+      "recommendation_type": "remove_volunteers",
+      "language_code": "fr",
+      "text": "[TODO:FR] Pull volunteer potato plants from last season's plots to eliminate early blight bridges.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.remove_volunteers",
+      "crop_type": "potato",
+      "recommendation_type": "remove_volunteers",
+      "language_code": "pt",
+      "text": "[TODO:PT] Pull volunteer potato plants from last season's plots to eliminate early blight bridges.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.remove_volunteers",
+      "crop_type": "potato",
+      "recommendation_type": "remove_volunteers",
+      "language_code": "ts",
+      "text": "[TODO:TS] Pull volunteer potato plants from last season's plots to eliminate early blight bridges.",
+      "audio_url": "/static/audio/ts/potato_remove_volunteers.mp3"
+    },
+    {
+      "template_id": "potato.remove_volunteers",
+      "crop_type": "potato",
+      "recommendation_type": "remove_volunteers",
+      "language_code": "zu",
+      "text": "[TODO:ZU] Pull volunteer potato plants from last season's plots to eliminate early blight bridges.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.remove_volunteers",
+      "crop_type": "potato",
+      "recommendation_type": "remove_volunteers",
+      "language_code": "st",
+      "text": "[TODO:ST] Pull volunteer potato plants from last season's plots to eliminate early blight bridges.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.extension_lab_test",
+      "crop_type": "potato",
+      "recommendation_type": "extension_lab_test",
+      "language_code": "en",
+      "text": "For persistent wilting patches, submit a soil sample to a lab via your extension officer.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.extension_lab_test",
+      "crop_type": "potato",
+      "recommendation_type": "extension_lab_test",
+      "language_code": "sw",
+      "text": "[TODO:SW] For persistent wilting patches, submit a soil sample to a lab via your extension officer.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.extension_lab_test",
+      "crop_type": "potato",
+      "recommendation_type": "extension_lab_test",
+      "language_code": "fr",
+      "text": "[TODO:FR] For persistent wilting patches, submit a soil sample to a lab via your extension officer.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.extension_lab_test",
+      "crop_type": "potato",
+      "recommendation_type": "extension_lab_test",
+      "language_code": "pt",
+      "text": "[TODO:PT] For persistent wilting patches, submit a soil sample to a lab via your extension officer.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.extension_lab_test",
+      "crop_type": "potato",
+      "recommendation_type": "extension_lab_test",
+      "language_code": "ts",
+      "text": "[TODO:TS] For persistent wilting patches, submit a soil sample to a lab via your extension officer.",
+      "audio_url": "/static/audio/ts/potato_extension_lab_test.mp3"
+    },
+    {
+      "template_id": "potato.extension_lab_test",
+      "crop_type": "potato",
+      "recommendation_type": "extension_lab_test",
+      "language_code": "zu",
+      "text": "[TODO:ZU] For persistent wilting patches, submit a soil sample to a lab via your extension officer.",
+      "audio_url": null
+    },
+    {
+      "template_id": "potato.extension_lab_test",
+      "crop_type": "potato",
+      "recommendation_type": "extension_lab_test",
+      "language_code": "st",
+      "text": "[TODO:ST] For persistent wilting patches, submit a soil sample to a lab via your extension officer.",
+      "audio_url": null
+    }
+  ]
+}

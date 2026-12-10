@@ -1,0 +1,38 @@
+{
+  "iso_code": "ET",
+  "name": "Ethiopia",
+  "phone_prefix": "+251",
+  "phone_regex": "^\\+251[0-9]{9}$",
+  "currency": "ETB",
+  "currency_symbol": "Br",
+  "met_authority": "Ethiopian Meteorology Institute (EMA)",
+  "weather_source_priorities": [
+    "EMA",
+    "CHIRPS",
+    "Sentinel-1",
+    "Sentinel-2",
+    "SMAP"
+  ],
+  "ussd_gateway": {
+    "provider": "africas_talking",
+    "short_code": "*804*7945#",
+    "country_code": "ET"
+  },
+  "hazard_thresholds": {
+    "flood_rain_24h_mm": 50.0,
+    "flood_rain_72h_mm": 100.0,
+    "flood_surface_water_change_pct": 15.0,
+    "drought_spi_threshold": -1.35,
+    "drought_soil_moisture_pct": 23.0,
+    "drought_ndvi_anomaly": -0.15,
+    "rainfall_regime": "kiremt_belg_highland"
+  },
+  "primary_crops": [
+    "wheat",
+    "maize",
+    "sorghum",
+    "barley",
+    "coffee"
+  ],
+  "regions": {}
+}

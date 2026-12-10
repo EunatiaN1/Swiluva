@@ -1,0 +1,37 @@
+{
+  "iso_code": "NG",
+  "name": "Nigeria",
+  "phone_prefix": "+234",
+  "phone_regex": "^\\+234[0-9]{10}$",
+  "currency": "NGN",
+  "currency_symbol": "₦",
+  "met_authority": "Nigerian Meteorological Agency (NiMet)",
+  "weather_source_priorities": [
+    "NiMet",
+    "CHIRPS",
+    "Sentinel-1",
+    "Sentinel-2",
+    "SMAP"
+  ],
+  "ussd_gateway": {
+    "provider": "africas_talking",
+    "short_code": "*347*7945#",
+    "country_code": "NG"
+  },
+  "hazard_thresholds": {
+    "flood_rain_24h_mm": 70.0,
+    "flood_rain_72h_mm": 135.0,
+    "flood_surface_water_change_pct": 18.0,
+    "drought_spi_threshold": -1.5,
+    "drought_soil_moisture_pct": 20.0,
+    "drought_ndvi_anomaly": -0.18,
+    "rainfall_regime": "west_african_monsoon"
+  },
+  "primary_crops": [
+    "cassava",
+    "yam",
+    "maize",
+    "tomato"
+  ],
+  "regions": {}
+}

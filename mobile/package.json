@@ -1,0 +1,24 @@
+{
+  "name": "swiluva-mobile",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "build:apk": "eas build -p android --profile preview",
+    "lint:i18n": "python3 ../scripts/check_no_hardcoded_strings.py"
+  },
+  "dependencies": {
+    "expo": "~52.0.0",
+    "expo-av": "~15.0.0",
+    "expo-image-picker": "~16.0.0",
+    "expo-speech": "~13.0.0",
+    "@react-native-async-storage/async-storage": "1.23.1",
+    "react": "18.3.1",
+    "react-native": "0.76.5"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.12",
+    "typescript": "~5.6.3"
+  }
+}
