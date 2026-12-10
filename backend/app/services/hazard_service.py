@@ -13,6 +13,7 @@ from typing import Any
 
 from sqlalchemy.orm import Session
 
+from app.database import utcnow
 from app.models import Farm, HazardZone
 from app.services.country_config import get_effective_farm_config
 from app.services.localisation import translate
@@ -173,7 +174,7 @@ def evaluate_farm_hazards(
                 existing.geometry = geo
                 existing.why_explanation = why
                 existing.protective_actions = acts
-                existing.last_updated = datetime.utcnow()
+                existing.last_updated = utcnow()
                 existing.data_sources_used = data_sources
             else:
                 db.add(
@@ -209,7 +210,7 @@ def evaluate_farm_hazards(
             "geojson": drought_geo,
         },
         "data_sources_used": data_sources,
-        "last_updated": datetime.utcnow().isoformat() + "Z",
+        "last_updated": utcnow().isoformat() + "Z",
         "disclaimer_warning": translate(db, "disclaimer.not_official_warning", language_code),
         "disclaimer_probabilistic": translate(db, "disclaimer.heatmap_probabilistic", language_code),
         "source_tool": "hazard",

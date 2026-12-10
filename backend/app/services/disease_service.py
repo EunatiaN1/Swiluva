@@ -14,6 +14,7 @@ import httpx
 from sqlalchemy.orm import Session
 
 from app.config import settings
+from app.database import utcnow
 from app.models import Farm, FeedItem, Plot, Scan
 from app.services.localisation import get_recommendation_template, translate
 from app.services.outbreak_service import check_and_trigger_outbreak
@@ -114,7 +115,7 @@ def screen_leaf_photo(
         farm_id=farm.id,
         user_id=user_id,
         crop_type=crop,
-        image_url=f"/uploads/scans/{farm.id}_{int(datetime.utcnow().timestamp())}_{filename}",
+        image_url=f"/uploads/scans/{farm.id}_{int(utcnow().timestamp())}_{filename}",
         model_label=primary["label"],
         confidence=float(primary["confidence"]),
         top_2_json=inference_result["top_2"],
@@ -137,7 +138,7 @@ def screen_leaf_photo(
                 template_id="feed_tpl.fungicide_before_rain",
                 template_params={"crop": crop, "rain_mm": rain_48h},
                 reason=f"Leaf screening flagged {primary['display_name']} ({int(primary['confidence']*100)}% softmax); {weather_note}",
-                due_date=datetime.utcnow().date() + timedelta(days=2),
+                due_date=utcnow().date() + timedelta(days=2),
                 status="pending",
                 source_tool="disease",
             )

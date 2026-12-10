@@ -9,7 +9,7 @@ from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
 from app.config import settings
-from app.database import get_db
+from app.database import get_db, utcnow
 from app.models import Country, Farm, Region, User
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
@@ -43,7 +43,7 @@ def _issue_token(user: User) -> str:
         "phone": user.phone,
         "role": user.role,
         "lang": user.preferred_language,
-        "exp": datetime.utcnow() + timedelta(days=30),
+        "exp": utcnow() + timedelta(days=30),
     }
     return jwt.encode(payload, settings.jwt_secret, algorithm=settings.jwt_algorithm)
 

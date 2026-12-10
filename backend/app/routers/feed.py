@@ -7,7 +7,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
-from app.database import get_db
+from app.database import get_db, utcnow
 from app.models import AnalyticsEvent, Farm, FeedItem
 from app.services.feed_engine import get_ranked_feed, regenerate_feed_for_farm, serialize_feed_items
 
@@ -55,7 +55,7 @@ def update_feed_item_status(item_id: int, body: FeedActionBody, db: Session = De
         raise HTTPException(status_code=400, detail="status must be 'done' or 'dismissed'")
     item.status = body.status
     if body.status == "done":
-        item.completed_at = datetime.utcnow()
+        item.completed_at = utcnow()
     db.add(
         AnalyticsEvent(
             user_id=body.user_id,

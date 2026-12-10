@@ -23,6 +23,7 @@ from typing import Any
 
 from sqlalchemy.orm import Session
 
+from app.database import utcnow
 from app.models import Farm, WeatherSnapshot
 from app.services.country_config import get_effective_farm_config
 
@@ -133,7 +134,7 @@ def refresh_weather_for_farm(db: Session, farm: Farm) -> WeatherSnapshot:
         drainage_proximity_m=baseline["drainage_proximity_m"],
         source=source_tag,
         forecast_text=forecast_text,
-        captured_at=datetime.utcnow(),
+        captured_at=utcnow(),
     )
     db.add(snap)
     db.commit()

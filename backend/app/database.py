@@ -1,9 +1,16 @@
 from __future__ import annotations
 
+from datetime import datetime, timezone
+
 from sqlalchemy import create_engine, text
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
 from app.config import settings
+
+
+def utcnow() -> datetime:
+    """Timezone-safe UTC timestamp without Python 3.14 utcnow() deprecation warnings."""
+    return datetime.now(timezone.utc).replace(tzinfo=None)
 
 connect_args = {"check_same_thread": False} if settings.database_url.startswith("sqlite") else {}
 

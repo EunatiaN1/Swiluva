@@ -16,7 +16,7 @@ from sqlalchemy import (
 )
 from sqlalchemy.orm import relationship
 
-from app.database import Base
+from app.database import Base, utcnow
 
 
 class Country(Base):
@@ -55,7 +55,7 @@ class User(Base):
     region_id = Column(Integer, ForeignKey("regions.id"), nullable=True)
     preferred_language = Column(String(8), nullable=False, default="en")
     device_group_id = Column(String(64), nullable=True, index=True)  # shared-device multi-profile support
-    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    created_at = Column(DateTime, default=utcnow, nullable=False)
 
 
 class Farm(Base):
@@ -134,7 +134,7 @@ class WeatherSnapshot(Base):
     drainage_proximity_m = Column(Float, nullable=False, default=450.0)
     source = Column(String(128), nullable=False)
     forecast_text = Column(Text, nullable=True)
-    captured_at = Column(DateTime, default=datetime.utcnow, nullable=False, index=True)
+    captured_at = Column(DateTime, default=utcnow, nullable=False, index=True)
 
 
 # --- Farm Profile ---
@@ -164,7 +164,7 @@ class SoilRecord(Base):
     organic_matter = Column(Float, nullable=False, default=2.0)
     source = Column(String(32), nullable=False, default="manual")  # manual | lab_upload
     lab_report_url = Column(String(256), nullable=True)
-    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    created_at = Column(DateTime, default=utcnow, nullable=False)
 
 
 class Scan(Base):
@@ -183,7 +183,7 @@ class Scan(Base):
     gemini_used = Column(Boolean, nullable=False, default=False)
     flagged_for_review = Column(Boolean, nullable=False, default=False)
     expert_label = Column(String(128), nullable=True)
-    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    created_at = Column(DateTime, default=utcnow, nullable=False)
     synced = Column(Boolean, nullable=False, default=True)
 
 
@@ -196,7 +196,7 @@ class HarvestRecord(Base):
     yield_kg = Column(Float, nullable=False)
     revenue_local = Column(Float, nullable=False)
     currency = Column(String(16), nullable=False, default="ZAR")
-    recorded_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    recorded_at = Column(DateTime, default=utcnow, nullable=False)
 
 
 # --- Unified Assistant Feed (single source of truth) ---
@@ -213,7 +213,7 @@ class FeedItem(Base):
     due_date = Column(Date, nullable=True)
     status = Column(String(32), nullable=False, default="pending")  # pending | done | dismissed
     source_tool = Column(String(32), nullable=False)  # disease | soil | weather | hazard
-    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    created_at = Column(DateTime, default=utcnow, nullable=False)
     completed_at = Column(DateTime, nullable=True)
 
 
@@ -229,7 +229,7 @@ class OutbreakAlert(Base):
     radius_km = Column(Float, nullable=False, default=5.0)
     center_lat = Column(Float, nullable=False)
     center_lon = Column(Float, nullable=False)
-    issued_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    issued_at = Column(DateTime, default=utcnow, nullable=False)
 
 
 # --- Hazard Zones (tool-level, surfaced through feed) ---
@@ -244,7 +244,7 @@ class HazardZone(Base):
     why_explanation = Column(Text, nullable=False)
     protective_actions = Column(JSON, nullable=False, default=list)
     forecast_horizon_h = Column(Integer, nullable=False, default=0)  # 0 | 24 | 48
-    last_updated = Column(DateTime, default=datetime.utcnow, nullable=False)
+    last_updated = Column(DateTime, default=utcnow, nullable=False)
     data_sources_used = Column(JSON, nullable=False, default=list)
 
 
@@ -260,7 +260,7 @@ class ConversationMessage(Base):
     audio_url = Column(String(256), nullable=True)
     source_tool = Column(String(32), nullable=True)  # disease | soil | hazard | weather | None
     gemini_used = Column(Boolean, nullable=False, default=False)
-    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    created_at = Column(DateTime, default=utcnow, nullable=False)
 
 
 # --- Adoption, Consent & Measurement Hooks ---
@@ -271,7 +271,7 @@ class ConsentLog(Base):
     user_id = Column(Integer, ForeignKey("users.id"), nullable=False, index=True)
     consent_type = Column(String(64), nullable=False, default="gemini_processing")
     granted = Column(Boolean, nullable=False)
-    timestamp = Column(DateTime, default=datetime.utcnow, nullable=False)
+    timestamp = Column(DateTime, default=utcnow, nullable=False)
 
 
 class AnalyticsEvent(Base):
@@ -282,7 +282,7 @@ class AnalyticsEvent(Base):
     farm_id = Column(Integer, ForeignKey("farms.id"), nullable=True, index=True)
     event_type = Column(String(64), nullable=False, index=True)
     payload = Column(JSON, nullable=False, default=dict)
-    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    created_at = Column(DateTime, default=utcnow, nullable=False)
 
 
 class GeminiCallMetric(Base):
@@ -293,4 +293,4 @@ class GeminiCallMetric(Base):
     success = Column(Boolean, nullable=False)
     latency_ms = Column(Float, nullable=False)
     reason = Column(String(128), nullable=True)
-    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    created_at = Column(DateTime, default=utcnow, nullable=False)

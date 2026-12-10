@@ -12,6 +12,7 @@ from datetime import datetime, timedelta
 from sqlalchemy.orm import Session
 
 from app.config import settings
+from app.database import utcnow
 from app.models import Farm, FeedItem, OutbreakAlert, Plot, Scan
 
 
@@ -33,7 +34,7 @@ def check_and_trigger_outbreak(
     if disease_label.endswith("_healthy"):
         return None
 
-    cutoff = datetime.utcnow() - timedelta(days=settings.outbreak_window_days)
+    cutoff = utcnow() - timedelta(days=settings.outbreak_window_days)
     recent_scans = (
         db.query(Scan, Farm)
         .join(Farm, Scan.farm_id == Farm.id)
@@ -102,7 +103,7 @@ def check_and_trigger_outbreak(
                             "crop": crop_type,
                         },
                         reason=f"{len(nearby_reporters)} nearby reports within {settings.outbreak_radius_km} km in the past {settings.outbreak_window_days} days.",
-                        due_date=datetime.utcnow().date() + timedelta(days=2),
+                        due_date=utcnow().date() + timedelta(days=2),
                         status="pending",
                         source_tool="disease",
                     )

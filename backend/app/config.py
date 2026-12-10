@@ -2,10 +2,11 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
-from pydantic_settings import BaseSettings
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
     app_env: str = os.getenv("APP_ENV", "development")  # development | staging | production
     database_url: str = os.getenv("DATABASE_URL", "sqlite:///./swiluva_dev.db")
     redis_url: str = os.getenv("REDIS_URL", "redis://redis:6379/0")
@@ -45,10 +46,6 @@ class Settings(BaseSettings):
         if candidate.exists():
             return candidate
         return Path("/app/configs")
-
-    class Config:
-        env_file = ".env"
-        extra = "ignore"
 
 
 settings = Settings()
